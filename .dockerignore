@@ -1,0 +1,22 @@
+# Root-context builds (legacy single-container Dockerfile, and nginx/Dockerfile
+# which needs both frontend/ and frontend-portal/ from the repo root).
+.git
+.gitignore
+*.md
+.env
+.env.*
+!.env.example
+
+backend/.venv
+backend/audit.db
+backend/**/__pycache__
+backend/**/*.pyc
+backend/data/uploads
+backend/data/docs
+
+frontend/node_modules
+frontend/dist
+frontend-portal/node_modules
+frontend-portal/dist
+
+data/uploads

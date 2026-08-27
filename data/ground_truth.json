@@ -1,0 +1,277 @@
+[
+ {
+  "project": "PRJ-0103",
+  "quarter": "2025Q2",
+  "type": "dup_invoice_exact",
+  "detail": {
+   "invoice_number": "AEC-3942",
+   "amount": 1405.62
+  }
+ },
+ {
+  "project": "PRJ-0103",
+  "quarter": "2025Q2",
+  "type": "dup_invoice_renumbered",
+  "detail": {
+   "vendor": "Clearwater Consulting",
+   "amount": 1324.15
+  }
+ },
+ {
+  "project": "PRJ-0104",
+  "quarter": "2025Q2",
+  "type": "threshold_shave",
+  "detail": {
+   "invoice_number": "AEC-4013",
+   "amount": 9643.13
+  }
+ },
+ {
+  "project": "PRJ-0104",
+  "quarter": "2025Q2",
+  "type": "split_purchase",
+  "detail": {
+   "vendor": "Northfield Machinery",
+   "invoices": [
+    "NM-1622",
+    "NM-1635",
+    "NM-1656"
+   ]
+  }
+ },
+ {
+  "project": "PRJ-0104",
+  "quarter": "2025Q2",
+  "type": "scanned_receipt",
+  "detail": {
+   "invoice_number": "SH-0999"
+  }
+ },
+ {
+  "project": "PRJ-0105",
+  "quarter": "2025Q2",
+  "type": "budget_overrun",
+  "detail": {
+   "category": "Travel",
+   "target_ratio": 1.22,
+   "approved": 6910.0,
+   "spent": 8424.65
+  }
+ },
+ {
+  "project": "PRJ-0106",
+  "quarter": "2025Q2",
+  "type": "ineligible",
+  "detail": {
+   "description": "Staff entertainment dinner",
+   "amount": 1141.02
+  }
+ },
+ {
+  "project": "PRJ-0107",
+  "quarter": "2025Q2",
+  "type": "no_bid",
+  "detail": {
+   "invoice_number": "RCW-1795",
+   "amount": 25400.89
+  }
+ },
+ {
+  "project": "PRJ-0108",
+  "quarter": "2025Q2",
+  "type": "collusion",
+  "detail": {
+   "vendor": "Meridian Field Services"
+  }
+ },
+ {
+  "project": "PRJ-0110",
+  "quarter": "2025Q2",
+  "type": "missing_invoice",
+  "detail": {
+   "invoice_ref": "MISSING-203",
+   "amount": 3812.67
+  }
+ },
+ {
+  "project": "PRJ-0114",
+  "quarter": "2025Q2",
+  "type": "amount_mismatch",
+  "detail": {
+   "invoice_number": "GT-1572",
+   "reported": 1032.38,
+   "invoice_amount": 1095.89
+  }
+ },
+ {
+  "project": "PRJ-0115",
+  "quarter": "2025Q2",
+  "type": "collusion",
+  "detail": {
+   "vendor": "Meridian Field Services"
+  }
+ },
+ {
+  "project": "PRJ-0118",
+  "quarter": "2025Q1",
+  "type": "scanned_receipt",
+  "detail": {
+   "invoice_number": "UOS-1064"
+  }
+ },
+ {
+  "project": "PRJ-0121",
+  "quarter": "2025Q2",
+  "type": "admin_cap",
+  "detail": {}
+ },
+ {
+  "project": "PRJ-0121",
+  "quarter": "2025Q2",
+  "type": "round_numbers",
+  "detail": {}
+ },
+ {
+  "project": "PRJ-0124",
+  "quarter": "2025Q2",
+  "type": "benford",
+  "detail": {}
+ },
+ {
+  "project": "PRJ-0126",
+  "quarter": "2025Q2",
+  "type": "late_submission",
+  "detail": {}
+ },
+ {
+  "project": "PRJ-0127",
+  "quarter": "2025Q2",
+  "type": "outside_period",
+  "detail": {
+   "date": "2024-06-19",
+   "invoice_number": "AEC-4587"
+  }
+ },
+ {
+  "project": "PRJ-0127",
+  "quarter": "2025Q2",
+  "type": "scanned_receipt",
+  "detail": {
+   "invoice_number": "PBL-5560"
+  }
+ },
+ {
+  "project": "PRJ-0128",
+  "quarter": "2025Q2",
+  "type": "iforest_outlier",
+  "detail": {
+   "invoice_number": "SP-4086",
+   "amount": 47341.59
+  }
+ },
+ {
+  "project": "PRJ-0130",
+  "quarter": "2025Q2",
+  "type": "collusion",
+  "detail": {
+   "vendor": "Meridian Field Services"
+  }
+ },
+ {
+  "project": "PRJ-0133",
+  "quarter": "2025Q2",
+  "type": "dup_invoice_exact",
+  "detail": {
+   "invoice_number": "NM-2368",
+   "amount": 4100.69
+  }
+ },
+ {
+  "project": "PRJ-0135",
+  "quarter": "2025Q2",
+  "type": "dup_invoice_renumbered",
+  "detail": {
+   "vendor": "Stratum Partners",
+   "amount": 1819.01
+  }
+ },
+ {
+  "project": "PRJ-0138",
+  "quarter": "2025Q2",
+  "type": "threshold_shave",
+  "detail": {
+   "invoice_number": "NM-2526",
+   "amount": 9665.34
+  }
+ },
+ {
+  "project": "PRJ-0142",
+  "quarter": "2025Q2",
+  "type": "dup_invoice_exact",
+  "detail": {
+   "invoice_number": "AEC-5028",
+   "amount": 4052.99
+  }
+ },
+ {
+  "project": "PRJ-0142",
+  "quarter": "2025Q2",
+  "type": "threshold_shave",
+  "detail": {
+   "invoice_number": "AEC-5065",
+   "amount": 9800.0
+  }
+ },
+ {
+  "project": "PRJ-0142",
+  "quarter": "2025Q2",
+  "type": "budget_overrun",
+  "detail": {
+   "category": "Travel",
+   "target_ratio": 1.22,
+   "approved": 4590.0,
+   "spent": 5597.49
+  }
+ },
+ {
+  "project": "PRJ-0143",
+  "quarter": "2025Q2",
+  "type": "split_purchase",
+  "detail": {
+   "vendor": "Crescent Tech Supply",
+   "invoices": [
+    "CTS-2986",
+    "CTS-3000",
+    "CTS-3026"
+   ]
+  }
+ },
+ {
+  "project": "PRJ-0145",
+  "quarter": "2025Q2",
+  "type": "budget_overrun",
+  "detail": {
+   "category": "Travel",
+   "target_ratio": 1.21,
+   "approved": 1080.0,
+   "spent": 1308.72
+  }
+ },
+ {
+  "project": "PRJ-0145",
+  "quarter": "2025Q2",
+  "type": "scanned_receipt",
+  "detail": {
+   "invoice_number": "RCW-3134"
+  }
+ },
+ {
+  "project": "PRJ-0146",
+  "quarter": "2025Q2",
+  "type": "ineligible",
+  "detail": {
+   "description": "Staff entertainment dinner",
+   "amount": 699.59
+  }
+ }
+]

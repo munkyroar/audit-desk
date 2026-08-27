@@ -1,0 +1,130 @@
+# HTTP reverse proxy + static SPA hosting for Audit Desk.
+#
+# Used by the base docker-compose.yml -- suitable for local testing, and for
+# production deployments that sit behind another TLS terminator (a cloud
+# load balancer, Cloudflare, etc.). For nginx to terminate TLS itself, use
+# docker-compose.prod.yml instead, which swaps this file for
+# nginx/templates/tls.conf.template.
+#
+# ${ADMIN_DOMAIN} / ${PORTAL_DOMAIN} / ${BACKEND_UPSTREAM} are filled in by
+# the official nginx image's built-in envsubst-on-templates entrypoint from
+# the container's environment (see docker-compose.yml) -- no extra tooling
+# needed. Everything else ($host, $remote_addr, ...) is a normal nginx
+# variable and is left untouched because it isn't an environment variable.
+
+server_tokens off;
+
+gzip on;
+gzip_comp_level 5;
+gzip_min_length 512;
+gzip_types text/plain text/css application/json application/javascript
+           text/javascript application/xml text/xml image/svg+xml;
+
+# General API rate limit: generous enough for normal use, low enough to blunt
+# a scripted flood. The backend enforces its own, tighter, per-route limits
+# (see backend/app/security.py) -- this is the first, cheaper line of defense.
+limit_req_zone $binary_remote_addr zone=general_zone:10m rate=20r/s;
+limit_req_zone $binary_remote_addr zone=auth_zone:10m rate=10r/m;
+limit_conn_zone $binary_remote_addr zone=perip_zone:10m;
+
+upstream backend_upstream {
+    server ${BACKEND_UPSTREAM};
+    keepalive 32;
+}
+
+# ── Audit workspace (staff) ────────────────────────────────────────────────
+# Intended for internal/authorized use only. Uncomment and fill in the `allow`
+# lines below with your office/VPN IP range(s) once you know them; everything
+# else stays reachable only after that allowlist passes.
+server {
+    listen 80;
+    server_name ${ADMIN_DOMAIN};
+
+    client_max_body_size 20m;
+    limit_conn perip_zone 20;
+
+    # --- optional IP allowlist for the staff workspace ---------------------
+    # allow 203.0.113.0/24;      # your office / VPN range
+    # allow 198.51.100.10;       # a specific static IP
+    # deny  all;
+    # -------------------------------------------------------------------
+
+    location = /healthz {
+        access_log off;
+        return 200 "ok\n";
+        add_header Content-Type text/plain;
+    }
+
+    location /api/auth/login {
+        limit_req zone=auth_zone burst=5 nodelay;
+        proxy_pass http://backend_upstream;
+        include /etc/nginx/proxy_params.inc;
+    }
+
+    location /api/ {
+        limit_req zone=general_zone burst=40 nodelay;
+        proxy_pass http://backend_upstream;
+        include /etc/nginx/proxy_params.inc;
+    }
+
+    location / {
+        root /usr/share/nginx/html/admin;
+        try_files $uri $uri/ /index.html;
+        add_header X-Content-Type-Options nosniff always;
+        add_header X-Frame-Options DENY always;
+        add_header Referrer-Policy strict-origin-when-cross-origin always;
+    }
+
+    location ~* \.(?:js|css|png|jpg|jpeg|gif|svg|woff2?|ttf)$ {
+        root /usr/share/nginx/html/admin;
+        expires 7d;
+        add_header Cache-Control "public, max-age=604800, immutable";
+    }
+}
+
+# ── Grantee portal (public) ────────────────────────────────────────────────
+server {
+    listen 80;
+    server_name ${PORTAL_DOMAIN};
+
+    client_max_body_size 20m;
+    limit_conn perip_zone 20;
+
+    location = /healthz {
+        access_log off;
+        return 200 "ok\n";
+        add_header Content-Type text/plain;
+    }
+
+    location /api/auth/login {
+        limit_req zone=auth_zone burst=5 nodelay;
+        proxy_pass http://backend_upstream;
+        include /etc/nginx/proxy_params.inc;
+    }
+
+    location /api/portal/public/signup {
+        limit_req zone=auth_zone burst=3 nodelay;
+        proxy_pass http://backend_upstream;
+        include /etc/nginx/proxy_params.inc;
+    }
+
+    location /api/ {
+        limit_req zone=general_zone burst=40 nodelay;
+        proxy_pass http://backend_upstream;
+        include /etc/nginx/proxy_params.inc;
+    }
+
+    location / {
+        root /usr/share/nginx/html/portal;
+        try_files $uri $uri/ /index.html;
+        add_header X-Content-Type-Options nosniff always;
+        add_header X-Frame-Options DENY always;
+        add_header Referrer-Policy strict-origin-when-cross-origin always;
+    }
+
+    location ~* \.(?:js|css|png|jpg|jpeg|gif|svg|woff2?|ttf)$ {
+        root /usr/share/nginx/html/portal;
+        expires 7d;
+        add_header Cache-Control "public, max-age=604800, immutable";
+    }
+}

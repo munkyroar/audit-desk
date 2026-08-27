@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+backend/audit.db
+data/docs/
+node_modules/
+frontend/dist/
+frontend-portal/dist/
+.env
+.env.*
+!.env.example
+certs/
+backend/.venv/

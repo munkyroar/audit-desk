@@ -1,0 +1,447 @@
+/* ── Audit Desk · AuditCore-inspired design tokens ─────────────────────── */
+:root {
+  --navy: #161B33;
+  --navy-soft: #1F2547;
+  --paper: #F5F6FA;
+  --surface: #FFFFFF;
+  --ink: #14162B;
+  --muted: #6B7086;
+  --accent: #D99A3D;
+  --accent-soft: #FCF1DE;
+  --hairline: #E7E8F0;
+  --high: #D6493B;
+  --high-soft: #FBEAE8;
+  --medium: #C97A1F;
+  --medium-soft: #FBEEDD;
+  --low: #2F6FE0;
+  --low-soft: #E9F0FD;
+  --ok: #1E8E5A;
+  --ok-soft: #E4F5EC;
+  --sans: "Inter", -apple-system, "Segoe UI", sans-serif;
+  --mono: "Inter", ui-monospace, "SF Mono", Menlo, monospace;
+  --radius: 10px;
+}
+
+* { box-sizing: border-box; }
+html, body, #root { height: 100%; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 14px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+button { font-family: inherit; }
+a { color: var(--accent); text-decoration: none; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; transition: none !important; }
+}
+
+/* ── layout: dark rail + light content ─────────────────────────────────── */
+.shell { display: flex; min-height: 100vh; }
+.rail {
+  width: 236px; flex-shrink: 0;
+  background: var(--navy);
+  color: #C9CCE0;
+  display: flex; flex-direction: column;
+  padding: 18px 14px;
+  position: sticky; top: 0; height: 100vh;
+  transition: width 0.18s ease;
+  overflow: hidden;
+}
+.rail.collapsed { width: 60px; padding: 18px 8px; }
+.rail.collapsed .navbtn { justify-content: center; padding: 8px 4px; position: relative; }
+/* Force the initials to sit dead-center in the collapsed pill regardless of
+   whether a sibling dot is also present (the dot is positioned absolutely,
+   so it can't be relied on to leave the label perfectly centered on its own). */
+.rail.collapsed .navbtn span:first-child { display: block; width: 100%; text-align: center; }
+.rail.collapsed .rail-foot { display: flex; justify-content: center; }
+.rail-top { display: flex; align-items: center; justify-content: space-between; gap: 6px; }
+.rail.collapsed .rail-top { justify-content: center; }
+.rail-toggle {
+  background: rgba(255,255,255,0.08); border: 0; color: #C9CCE0; cursor: pointer;
+  width: 22px; height: 22px; border-radius: 6px; font-size: 12px; flex-shrink: 0;
+}
+.rail-toggle:hover { background: rgba(255,255,255,0.16); }
+.wordmark { display: flex; align-items: center; gap: 9px; padding: 4px 6px 0; }
+.mark { width: 26px; height: 26px; display: block; flex-shrink: 0; }
+.mark-btn { border: 0; background: transparent; padding: 0; cursor: pointer; border-radius: 7px; }
+.mark-btn:hover { filter: brightness(1.12); }
+.wordmark .name { font-weight: 700; font-size: 15px; color: #fff; }
+.rail-section {
+  font-size: 10.5px; text-transform: uppercase; letter-spacing: 0.09em;
+  color: #6E739A; margin: 20px 10px 6px;
+}
+.rail nav { display: flex; flex-direction: column; gap: 1px; }
+.navbtn {
+  text-align: left; border: 0; background: transparent; color: #C9CCE0;
+  padding: 8px 10px; border-radius: 8px; font-size: 13.5px; cursor: pointer;
+  display: flex; align-items: center; justify-content: space-between;
+}
+.navbtn:hover { background: rgba(255,255,255,0.06); }
+.navbtn.active { background: var(--accent-soft); color: var(--navy); font-weight: 600; }
+.navbtn .count {
+  font-size: 11px; background: var(--high); color: #fff;
+  padding: 1px 6px; border-radius: 20px; font-weight: 600;
+}
+.navbtn .dot {
+  position: absolute; top: 5px; right: 6px;
+  width: 7px; height: 7px; border-radius: 50%; background: var(--high);
+}
+/* The nav sits in its own flexible region between the pinned logo and footer,
+   so a long list of tabs scrolls instead of pushing the footer off-screen. */
+.rail-scroll {
+  flex: 1 1 auto; min-height: 0; overflow-y: auto; overflow-x: hidden;
+  margin: 0 -6px; padding: 0 6px;
+  scrollbar-gutter: stable;
+  /* Firefox */
+  scrollbar-width: thin;
+  scrollbar-color: transparent transparent;
+  transition: scrollbar-color 0.25s ease;
+}
+.rail-scroll:hover { scrollbar-color: rgba(217,154,61,0.55) transparent; } /* accent thumb on Firefox hover */
+
+/* WebKit/Chromium: slim, rounded, animated accent thumb that appears on hover */
+.rail-scroll::-webkit-scrollbar { width: 8px; }
+.rail-scroll::-webkit-scrollbar-track { background: transparent; }
+.rail-scroll::-webkit-scrollbar-thumb {
+  background: transparent; border-radius: 20px;
+  border: 2px solid transparent; background-clip: content-box;
+  transition: background-color 0.25s ease;
+}
+.rail-scroll:hover::-webkit-scrollbar-thumb { background: rgba(217,154,61,0.5); background-clip: content-box; }
+.rail-scroll::-webkit-scrollbar-thumb:hover { background: rgba(217,154,61,0.85); background-clip: content-box; }
+.rail-scroll:hover::-webkit-scrollbar-thumb:active { background: var(--accent); background-clip: content-box; }
+/* collapsed rail: keep it clean, no visible track shift */
+.rail.collapsed .rail-scroll { margin: 0 -4px; padding: 0 4px; }
+
+.rail-foot {
+  flex-shrink: 0;
+  margin-top: auto; padding-top: 12px; border-top: 1px solid rgba(255,255,255,0.08);
+  font-size: 12px; color: #8A8FB0;
+}
+
+.content { flex: 1; min-width: 0; }
+.topbar {
+  background: var(--surface); border-bottom: 1px solid var(--hairline);
+  padding: 12px 28px; display: flex; align-items: center; gap: 14px;
+}
+.breadcrumb { font-size: 13px; color: var(--muted); flex-shrink: 0; }
+.breadcrumb b { color: var(--ink); font-weight: 600; }
+.topsearch {
+  flex: 1; max-width: 340px; border: 1px solid var(--hairline); background: var(--paper);
+  border-radius: 8px; padding: 7px 12px; font-size: 13px; color: var(--ink);
+}
+.topsearch:focus { outline: none; border-color: var(--accent); background: var(--surface); }
+.page { padding: 24px 28px 56px; max-width: 1220px; }
+.page-title { font-size: 22px; font-weight: 700; margin: 0 0 4px; letter-spacing: -0.01em; }
+.page-sub { margin: 0 0 18px; font-size: 13.5px; color: var(--muted); max-width: 68ch; }
+.live-line { display: flex; align-items: center; gap: 8px; font-size: 13px; color: var(--muted); margin-bottom: 18px; }
+.live-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--ok); flex-shrink: 0; }
+
+@media (max-width: 860px) {
+  .shell { flex-direction: column; }
+  .rail { width: 100%; height: auto; position: static; }
+  .page { padding: 16px 14px 44px; }
+  .topbar { padding: 10px 14px; flex-wrap: wrap; }
+  .stat-grid, .grid-2, .grid-2-stretch, .case-grid { grid-template-columns: 1fr !important; }
+}
+
+/* ── stat cards ─────────────────────────────────────────────────────────── */
+.stat-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-bottom: 18px; }
+.stat-card {
+  background: var(--surface); border: 1px solid var(--hairline); border-radius: var(--radius);
+  padding: 16px 18px;
+}
+.stat-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px; }
+.stat-label { font-size: 11px; text-transform: uppercase; letter-spacing: 0.07em; color: var(--muted); font-weight: 600; }
+.stat-icon {
+  width: 30px; height: 30px; border-radius: 8px; display: flex; align-items: center; justify-content: center;
+  font-size: 14px;
+}
+.stat-value { font-size: 27px; font-weight: 700; letter-spacing: -0.01em; }
+.stat-trend { font-size: 12px; margin-top: 5px; color: var(--muted); }
+.stat-trend.up { color: var(--ok); } .stat-trend.down { color: var(--high); }
+
+/* ── stamps / pills ─────────────────────────────────────────────────────── */
+.stamp {
+  display: inline-block; font-size: 11px; font-weight: 600;
+  padding: 2px 9px; border-radius: 20px; white-space: nowrap;
+}
+.stamp.high { color: var(--high); background: var(--high-soft); }
+.stamp.medium { color: var(--medium); background: var(--medium-soft); }
+.stamp.low { color: var(--low); background: var(--low-soft); }
+.stamp.ok { color: var(--ok); background: var(--ok-soft); }
+.stamp.accent { color: #92621B; background: var(--accent-soft); }
+.stamp.plain { color: var(--muted); background: var(--paper); }
+
+/* ── cards, tables ─────────────────────────────────────────────────────── */
+.card {
+  background: var(--surface); border: 1px solid var(--hairline);
+  border-radius: var(--radius); padding: 16px 18px;
+}
+.upload-center { display: flex; justify-content: center; padding-top: 8px; }
+.upload-card {
+  width: 100%; max-width: 460px; display: grid; gap: 14px;
+  box-shadow: 0 10px 30px rgba(20, 22, 43, 0.10), 0 2px 8px rgba(20, 22, 43, 0.06);
+}
+.field-box {
+  display: grid; gap: 6px; padding: 10px 12px; border-radius: 8px;
+  background: var(--paper); border: 1px solid var(--hairline);
+  box-shadow: 0 1px 3px rgba(20, 22, 43, 0.05);
+}
+/* make every control fill its box so all field cards read the same width */
+.field-box .inp, .field-box input, .field-box .btn-row {
+  width: 100%; box-sizing: border-box;
+}
+.field-box .btn-row { display: flex; gap: 10px; }
+.field-box .btn-row .inp { flex: 1; min-width: 0; }
+.field-box label { font-weight: 600; }
+.card-title { font-size: 14.5px; font-weight: 700; margin: 0 0 2px; }
+.card-sub { font-size: 12px; color: var(--muted); margin: 0 0 12px; }
+.table { width: 100%; border-collapse: collapse; background: var(--surface);
+  border: 1px solid var(--hairline); border-radius: var(--radius); overflow: hidden; }
+.table th {
+  font-size: 10.5px; text-transform: uppercase; letter-spacing: 0.07em; color: var(--muted); font-weight: 600;
+  text-align: left; padding: 9px 12px; border-bottom: 1px solid var(--hairline);
+  background: var(--paper);
+}
+.table th.sortable { cursor: pointer; user-select: none; white-space: nowrap; }
+.table th.sortable:hover { color: var(--ink); }
+.sort-arrow { color: var(--accent); font-size: 9px; }
+.table td { padding: 9px 12px; border-bottom: 1px solid var(--hairline); vertical-align: top; }
+.table tr:last-child td { border-bottom: 0; }
+.row-click { cursor: pointer; }
+.row-click:hover td { background: var(--paper); }
+.num { font-variant-numeric: tabular-nums; white-space: nowrap; }
+.code { font-family: var(--mono); font-size: 12.5px; font-weight: 600; color: var(--low); }
+.mut { color: var(--muted); }
+.small { font-size: 12px; }
+
+/* ── controls ──────────────────────────────────────────────────────────── */
+.btn {
+  border: 1px solid var(--hairline); background: var(--surface); color: var(--ink);
+  border-radius: 8px; padding: 7px 13px; font-size: 13px; cursor: pointer; font-weight: 500;
+}
+.btn:hover { border-color: var(--accent); }
+.btn.primary { background: var(--navy); border-color: var(--navy); color: #fff; }
+.btn.primary:hover { background: var(--navy-soft); }
+.btn.danger { border-color: var(--high); color: var(--high); }
+.btn.danger:hover { background: var(--high-soft); }
+.btn:disabled { opacity: 0.5; cursor: default; }
+.btn-row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+/* Every input/select/textarea in the app uses .inp (below) -- this keeps every
+   form control on one shared style, matching the grantee portal exactly. */
+
+/* ── risk meter ─────────────────────────────────────────────────────────── */
+.riskmeter { display: inline-flex; align-items: center; gap: 8px; }
+.riskmeter .score { font-weight: 700; font-size: 13px; }
+.riskmeter .score.high { color: var(--high); }
+.riskmeter .score.medium { color: var(--medium); }
+.riskmeter .score.low { color: var(--low); }
+
+/* ── flags ─────────────────────────────────────────────────────────────── */
+.flag {
+  background: var(--surface); border: 1px solid var(--hairline);
+  border-left: 3px solid var(--low); border-radius: var(--radius);
+  padding: 12px 14px; margin-bottom: 10px;
+}
+.flag.sev-high { border-left-color: var(--high); }
+.flag.sev-medium { border-left-color: var(--medium); }
+.flag.dismissed { opacity: 0.6; }
+.flag-head { display: flex; gap: 8px; align-items: baseline; flex-wrap: wrap; }
+.flag-title { font-weight: 600; font-size: 13.5px; }
+.flag-expl { margin: 7px 0 0; font-size: 13px; color: #333653; max-width: 78ch; }
+.flag-note { margin-top: 8px; font-size: 12.5px; background: var(--paper);
+  border-radius: 8px; padding: 7px 9px; }
+.evidence { margin-top: 9px; }
+.evidence summary { cursor: pointer; font-size: 12px; color: var(--accent); font-weight: 600; }
+.evidence-body { margin-top: 8px; font-size: 12.5px; }
+.evidence-body table { margin-top: 6px; }
+.review-box { margin-top: 10px; display: grid; gap: 8px; }
+.review-box textarea { width: 100%; min-height: 56px; resize: vertical; }
+
+/* ── list rows (categories, sectors, flag-panel) ───────────────────────── */
+.bar-row { margin-bottom: 11px; }
+.bar-row-head { display: flex; justify-content: space-between; font-size: 13px; margin-bottom: 4px; }
+.bar-row-head .name { font-weight: 600; }
+.bar-track { height: 5px; background: var(--paper); border-radius: 3px; overflow: hidden; }
+.bar-fill { height: 100%; border-radius: 3px; }
+
+/* ── case detail layout ────────────────────────────────────────────────── */
+.case-grid { display: grid; grid-template-columns: 1.6fr 1fr; gap: 18px; align-items: start; }
+.grid-2 { display: grid; grid-template-columns: 1.5fr 1fr; gap: 16px; align-items: start; }
+.dash-footer {
+  margin-top: 20px; padding-top: 14px; border-top: 1px solid var(--hairline);
+  display: flex; gap: 8px; flex-wrap: wrap; font-size: 12px; color: var(--muted);
+}
+.grid-2-stretch { display: grid; grid-template-columns: 1.5fr 1fr; gap: 16px; align-items: stretch; }
+.grid-2-stretch > .card { display: flex; flex-direction: column; }
+.side-panel { display: grid; gap: 14px; position: sticky; top: 20px; }
+.kv { display: grid; grid-template-columns: auto 1fr; gap: 3px 14px; font-size: 13px; }
+.kv dt { color: var(--muted); }
+.kv dd { margin: 0; text-align: right; }
+.budget-row { display: grid; grid-template-columns: 92px 1fr auto; gap: 8px;
+  align-items: center; font-size: 12px; margin-bottom: 5px; }
+.budget-bar { height: 6px; background: var(--paper); border-radius: 3px; overflow: hidden; }
+.budget-bar i { display: block; height: 100%; background: var(--accent); }
+.budget-bar i.over { background: var(--high); }
+
+/* ── disbursement / portfolio ──────────────────────────────────────────── */
+.verdict { display: flex; align-items: center; gap: 14px; padding: 16px;
+  border-radius: var(--radius); border: 1px solid var(--hairline); background: var(--surface); }
+.verdict .light { width: 46px; height: 46px; border-radius: 50%; flex-shrink: 0;
+  border: 3px solid rgba(0,0,0,0.06); }
+.verdict.green .light { background: var(--ok); }
+.verdict.amber .light { background: var(--medium); }
+.verdict.red .light { background: var(--high); }
+.verdict h3 { margin: 0; font-size: 15px; font-weight: 700; }
+.reasons { margin: 8px 0 0; padding-left: 18px; font-size: 13.5px; }
+.graph-box { background: var(--surface); border: 1px solid var(--hairline);
+  border-radius: var(--radius); padding: 8px; }
+
+/* ── query panel ───────────────────────────────────────────────────────── */
+.query-bar { display: flex; gap: 8px; }
+.query-bar .inp { flex: 1; }
+.chips { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 10px; }
+.chip { border: 1px solid var(--hairline); background: var(--surface); cursor: pointer;
+  border-radius: 20px; padding: 4px 11px; font-size: 12px; color: var(--muted); }
+.chip:hover { border-color: var(--accent); color: var(--accent); }
+
+.section-gap { margin-top: 20px; }
+.empty { color: var(--muted); font-size: 13.5px; padding: 18px;
+  border: 1px dashed var(--hairline); border-radius: var(--radius); text-align: center; }
+.toast { position: fixed; bottom: 18px; right: 18px; background: var(--navy); color: #fff;
+  padding: 10px 16px; border-radius: 8px; font-size: 13px; z-index: 50; }
+
+/* ── super-admin control plane ───────────────────────────────────────── */
+.panel {
+  background: var(--surface); border: 1px solid var(--hairline);
+  border-radius: var(--radius); padding: 18px 20px;
+}
+.sec-title { font-size: 14px; font-weight: 700; margin: 0 0 12px; color: var(--ink); }
+
+.btn.xs { padding: 3px 9px; font-size: 12px; border-radius: 6px; }
+
+.seg { display: inline-flex; border: 1px solid var(--hairline); border-radius: 8px; overflow: hidden; }
+.seg-btn {
+  padding: 7px 16px; font-size: 13px; background: var(--surface); color: var(--muted);
+  border: none; border-right: 1px solid var(--hairline); cursor: pointer;
+}
+.seg-btn:last-child { border-right: none; }
+.seg-btn.active { background: var(--navy); color: #fff; font-weight: 600; }
+
+.fld { display: block; margin-bottom: 12px; }
+.fld-lbl { display: block; font-size: 11.5px; font-weight: 600; color: var(--muted);
+  text-transform: uppercase; letter-spacing: 0.03em; margin-bottom: 4px; }
+.inp {
+  width: 100%; border: 1px solid var(--hairline); background: var(--paper);
+  border-radius: 9px; padding: 10px 12px; font-size: 14px; color: var(--ink);
+  font-family: inherit; box-sizing: border-box;
+}
+.inp:focus { outline: none; border-color: var(--accent); background: var(--surface); }
+.inp.code { font-family: var(--mono); font-size: 12.5px; }
+textarea.inp { min-height: 72px; resize: vertical; }
+.fld.chk { display: flex; align-items: center; gap: 8px; }
+
+/* File inputs get the raw OS widget by default (grey button, system font) --
+   reskin the button part so it matches the rest of the form controls instead
+   of looking like a leftover from an old HTML form. */
+.inp[type="file"] {
+  padding: 8px 10px; font-size: 12.5px; color: var(--muted); cursor: pointer;
+}
+.inp[type="file"]::file-selector-button,
+.inp[type="file"]::-webkit-file-upload-button {
+  border: 0; background: var(--navy); color: #fff; font-weight: 600;
+  font-size: 12.5px; padding: 7px 14px; border-radius: 7px; margin-right: 12px;
+  cursor: pointer; font-family: inherit; transition: background 0.15s ease;
+}
+.inp[type="file"]:hover::file-selector-button,
+.inp[type="file"]:hover::-webkit-file-upload-button { background: var(--navy-soft); }
+.fld.chk span { font-size: 13px; color: var(--ink); }
+.fld.chk input { width: 16px; height: 16px; accent-color: var(--navy); }
+
+.field-grid { display: grid; grid-template-columns: 1.2fr 1.4fr 0.9fr 0.9fr; gap: 12px; align-items: end; }
+.field-row { border: 1px solid var(--hairline); border-radius: 10px; padding: 14px;
+  margin-bottom: 12px; background: var(--paper); }
+.field-actions { display: flex; gap: 6px; margin-top: 8px; }
+
+.chip-row { display: flex; gap: 8px; flex-wrap: wrap; }
+.chip { padding: 5px 12px; font-size: 12.5px; border: 1px solid var(--hairline);
+  background: var(--surface); border-radius: 999px; cursor: pointer; color: var(--muted); }
+.chip.on { background: var(--accent-soft); border-color: var(--accent); color: #92621B; font-weight: 600; }
+
+.note { margin-top: 12px; padding: 10px 14px; border-radius: 8px; font-size: 13px; }
+.note.err { background: var(--high-soft); color: var(--high); border: 1px solid var(--high); }
+.note.ok { background: var(--ok-soft); color: var(--ok); border: 1px solid var(--ok); }
+
+.cred-preview { background: var(--ink); color: #E7E8F0; padding: 12px; border-radius: 8px;
+  font-family: var(--mono); font-size: 12px; white-space: pre-wrap; margin-top: 8px; }
+
+.auth-guard { min-height: 100vh; display: flex; align-items: center; justify-content: center;
+  background: var(--navy); padding: 24px; }
+.auth-guard .card h2 { margin: 12px 0 6px; }
+
+/* ── Finance usage bar (list + draggable) ─────────────────────────────── */
+.usagebar {
+  position: relative; height: 20px; border-radius: 7px; overflow: hidden;
+  background: var(--paper); border: 1px solid var(--hairline);
+}
+.usagebar-fill {
+  height: 100%; border-radius: 7px 0 0 7px;
+  transition: width 0.55s cubic-bezier(.22,.61,.36,1), background-color 0.35s ease;
+}
+.usagebar-thresh {
+  position: absolute; top: 0; bottom: 0; width: 2px; background: var(--ink);
+  transition: left 0.45s cubic-bezier(.22,.61,.36,1);
+}
+.usagebar-label {
+  position: absolute; left: 8px; top: 50%; transform: translateY(-50%);
+  font-size: 11px; font-weight: 700; color: #fff; pointer-events: none;
+  text-shadow: 0 1px 2px rgba(0,0,0,0.55);
+}
+/* larger, interactive variant in the detail panel */
+.usagebar.big { height: 40px; border-radius: 10px; touch-action: none; }
+.usagebar.big .usagebar-fill { border-radius: 10px 0 0 10px; }
+.usagebar.big .usagebar-label { left: 12px; font-size: 13px; }
+.usagebar.big.dragging .usagebar-fill { transition: background-color 0.35s ease; } /* no width lag while dragging */
+.usagebar-handle {
+  position: absolute; top: -4px; bottom: -4px; width: 4px; margin-left: -2px;
+  background: var(--ink); border-radius: 3px; cursor: ew-resize;
+  transition: left 0.35s cubic-bezier(.22,.61,.36,1), box-shadow 0.2s ease;
+  box-shadow: 0 0 0 0 rgba(20,22,43,0.18);
+}
+.usagebar.big.dragging .usagebar-handle { transition: box-shadow 0.2s ease; box-shadow: 0 0 0 6px rgba(217,154,61,0.22); }
+.usagebar-handle::before {
+  content: ""; position: absolute; left: 50%; top: 50%; transform: translate(-50%,-50%);
+  width: 14px; height: 14px; border-radius: 50%; background: var(--accent);
+  border: 2px solid #fff; box-shadow: 0 1px 4px rgba(0,0,0,0.25);
+}
+.usagebar-handle.locked::before { background: var(--high); }
+.usagebar-handle-flag {
+  position: absolute; bottom: calc(100% + 6px); left: 50%; transform: translateX(-50%);
+  background: var(--ink); color: #fff; font-size: 11px; font-weight: 600;
+  padding: 2px 7px; border-radius: 6px; white-space: nowrap; opacity: 0;
+  transition: opacity 0.2s ease;
+}
+.usagebar.big:hover .usagebar-handle-flag,
+.usagebar.big.dragging .usagebar-handle-flag { opacity: 1; }
+.usagebar-handle-flag::after {
+  content: ""; position: absolute; top: 100%; left: 50%; transform: translateX(-50%);
+  border: 4px solid transparent; border-top-color: var(--ink);
+}
+
+/* modal + plan bits for objective detail / finance plan (staff) */
+.modal-back { position: fixed; inset: 0; background: rgba(20,22,43,.45); display: flex;
+  align-items: center; justify-content: center; padding: 20px; z-index: 50; }
+.modal { background: var(--surface); border-radius: 12px; padding: 22px; max-width: 560px;
+  width: 100%; max-height: 85vh; overflow: auto; }
+.plan-cat { display: grid; grid-template-columns: 1fr auto; gap: 6px; padding: 6px 0;
+  border-bottom: 1px solid var(--hairline); font-size: 13px; }
+.plan-cat:last-child { border-bottom: none; }
+
+/* centered single-column layout for Mail Config */
+.mail-center { max-width: 560px; margin: 0 auto; }

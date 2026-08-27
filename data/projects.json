@@ -1,0 +1,1752 @@
+[
+ {
+  "code": "PRJ-0101",
+  "name": "Highland Water Access Project 01",
+  "sector": "Public Health",
+  "program": "Development Grants 2024\u201326",
+  "total_budget": 78000.0,
+  "start_date": "2024-08-21",
+  "end_date": "2026-12-28",
+  "budget_lines": {
+   "Personnel": 48300.0,
+   "Equipment": 2600.0,
+   "Travel": 1900.0,
+   "Supplies": 2700.0,
+   "Consultants": 3100.0,
+   "Training": 9700.0,
+   "Construction": 7200.0,
+   "Admin": 2700.0
+  },
+  "submissions": [
+   {
+    "quarter": "2025Q1",
+    "period_start": "2025-01-01",
+    "period_end": "2025-03-31",
+    "submitted_at": "2025-04-06",
+    "dir": "docs/PRJ-0101/2025Q1"
+   },
+   {
+    "quarter": "2025Q2",
+    "period_start": "2025-04-01",
+    "period_end": "2025-06-30",
+    "submitted_at": "2025-07-22",
+    "dir": "docs/PRJ-0101/2025Q2"
+   }
+  ]
+ },
+ {
+  "code": "PRJ-0102",
+  "name": "Coastal Flood Resilience Project 02",
+  "sector": "Rural Infrastructure",
+  "program": "Development Grants 2024\u201326",
+  "total_budget": 167000.0,
+  "start_date": "2024-09-03",
+  "end_date": "2026-06-28",
+  "budget_lines": {
+   "Personnel": 49800.0,
+   "Equipment": 41800.0,
+   "Travel": 1900.0,
+   "Supplies": 1900.0,
+   "Consultants": 11300.0,
+   "Training": 21500.0,
+   "Construction": 36800.0,
+   "Admin": 1900.0
+  },
+  "submissions": [
+   {
+    "quarter": "2025Q1",
+    "period_start": "2025-01-01",
+    "period_end": "2025-03-31",
+    "submitted_at": "2025-04-22",
+    "dir": "docs/PRJ-0102/2025Q1"
+   },
+   {
+    "quarter": "2025Q2",
+    "period_start": "2025-04-01",
+    "period_end": "2025-06-30",
+    "submitted_at": "2025-07-17",
+    "dir": "docs/PRJ-0102/2025Q2"
+   }
+  ]
+ },
+ {
+  "code": "PRJ-0103",
+  "name": "Community Solar Grid Project 03",
+  "sector": "Water & Sanitation",
+  "program": "Development Grants 2024\u201326",
+  "total_budget": 104000.0,
+  "start_date": "2024-07-26",
+  "end_date": "2026-09-28",
+  "budget_lines": {
+   "Personnel": 10700.0,
+   "Equipment": 33200.0,
+   "Travel": 1500.0,
+   "Supplies": 10000.0,
+   "Consultants": 40400.0,
+   "Training": 4100.0,
+   "Construction": 1500.0,
+   "Admin": 3100.0
+  },
+  "submissions": [
+   {
+    "quarter": "2025Q1",
+    "period_start": "2025-01-01",
+    "period_end": "2025-03-31",
+    "submitted_at": "2025-04-22",
+    "dir": "docs/PRJ-0103/2025Q1"
+   },
+   {
+    "quarter": "2025Q2",
+    "period_start": "2025-04-01",
+    "period_end": "2025-06-30",
+    "submitted_at": "2025-07-22",
+    "dir": "docs/PRJ-0103/2025Q2"
+   }
+  ]
+ },
+ {
+  "code": "PRJ-0104",
+  "name": "Sustainable Health Outreach Project 04",
+  "sector": "Water & Sanitation",
+  "program": "Development Grants 2024\u201326",
+  "total_budget": 136000.0,
+  "start_date": "2024-09-21",
+  "end_date": "2026-06-28",
+  "budget_lines": {
+   "Personnel": 47200.0,
+   "Equipment": 55300.0,
+   "Travel": 6400.0,
+   "Supplies": 3800.0,
+   "Consultants": 9600.0,
+   "Training": 2400.0,
+   "Construction": 7100.0,
+   "Admin": 4000.0
+  },
+  "submissions": [
+   {
+    "quarter": "2025Q1",
+    "period_start": "2025-01-01",
+    "period_end": "2025-03-31",
+    "submitted_at": "2025-04-05",
+    "dir": "docs/PRJ-0104/2025Q1"
+   },
+   {
+    "quarter": "2025Q2",
+    "period_start": "2025-04-01",
+    "period_end": "2025-06-30",
+    "submitted_at": "2025-07-11",
+    "dir": "docs/PRJ-0104/2025Q2"
+   }
+  ]
+ },
+ {
+  "code": "PRJ-0105",
+  "name": "Coastal Solar Grid Project 05",
+  "sector": "Digital Inclusion",
+  "program": "Development Grants 2024\u201326",
+  "total_budget": 128000.0,
+  "start_date": "2024-07-02",
+  "end_date": "2026-12-28",
+  "budget_lines": {
+   "Personnel": 46800.0,
+   "Equipment": 16200.0,
+   "Travel": 6910.0,
+   "Supplies": 1700.0,
+   "Consultants": 4800.0,
+   "Training": 9700.0,
+   "Construction": 38600.0,
+   "Admin": 3400.0
+  },
+  "submissions": [
+   {
+    "quarter": "2025Q1",
+    "period_start": "2025-01-01",
+    "period_end": "2025-03-31",
+    "submitted_at": "2025-04-08",
+    "dir": "docs/PRJ-0105/2025Q1"
+   },
+   {
+    "quarter": "2025Q2",
+    "period_start": "2025-04-01",
+    "period_end": "2025-06-30",
+    "submitted_at": "2025-07-17",
+    "dir": "docs/PRJ-0105/2025Q2"
+   }
+  ]
+ },
+ {
+  "code": "PRJ-0106",
+  "name": "Highland Road Rehabilitation Project 06",
+  "sector": "Public Health",
+  "program": "Development Grants 2024\u201326",
+  "total_budget": 88000.0,
+  "start_date": "2024-08-08",
+  "end_date": "2026-12-28",
+  "budget_lines": {
+   "Personnel": 46000.0,
+   "Equipment": 7500.0,
+   "Travel": 4500.0,
+   "Supplies": 6600.0,
+   "Consultants": 4100.0,
+   "Training": 1500.0,
+   "Construction": 15600.0,
+   "Admin": 2400.0
+  },
+  "submissions": [
+   {
+    "quarter": "2025Q1",
+    "period_start": "2025-01-01",
+    "period_end": "2025-03-31",
+    "submitted_at": "2025-04-21",
+    "dir": "docs/PRJ-0106/2025Q1"
+   },
+   {
+    "quarter": "2025Q2",
+    "period_start": "2025-04-01",
+    "period_end": "2025-06-30",
+    "submitted_at": "2025-07-12",
+    "dir": "docs/PRJ-0106/2025Q2"
+   }
+  ]
+ },
+ {
+  "code": "PRJ-0107",
+  "name": "Regional Nutrition Project 07",
+  "sector": "Renewable Energy",
+  "program": "Development Grants 2024\u201326",
+  "total_budget": 131000.0,
+  "start_date": "2024-07-10",
+  "end_date": "2026-12-28",
+  "budget_lines": {
+   "Personnel": 43300.0,
+   "Equipment": 3600.0,
+   "Travel": 2900.0,
+   "Supplies": 1900.0,
+   "Consultants": 12100.0,
+   "Training": 11700.0,
+   "Construction": 53200.0,
+   "Admin": 1900.0
+  },
+  "submissions": [
+   {
+    "quarter": "2025Q1",
+    "period_start": "2025-01-01",
+    "period_end": "2025-03-31",
+    "submitted_at": "2025-04-24",
+    "dir": "docs/PRJ-0107/2025Q1"
+   },
+   {
+    "quarter": "2025Q2",
+    "period_start": "2025-04-01",
+    "period_end": "2025-06-30",
+    "submitted_at": "2025-07-20",
+    "dir": "docs/PRJ-0107/2025Q2"
+   }
+  ]
+ },
+ {
+  "code": "PRJ-0108",
+  "name": "Rural Road Rehabilitation Project 08",
+  "sector": "Rural Infrastructure",
+  "program": "Development Grants 2024\u201326",
+  "total_budget": 243000.0,
+  "start_date": "2024-08-28",
+  "end_date": "2026-09-28",
+  "budget_lines": {
+   "Personnel": 17600.0,
+   "Equipment": 38900.0,
+   "Travel": 3000.0,
+   "Supplies": 18200.0,
+   "Consultants": 30500.0,
+   "Training": 2400.0,
+   "Construction": 130300.0,
+   "Admin": 2400.0
+  },
+  "submissions": [
+   {
+    "quarter": "2025Q1",
+    "period_start": "2025-01-01",
+    "period_end": "2025-03-31",
+    "submitted_at": "2025-04-20",
+    "dir": "docs/PRJ-0108/2025Q1"
+   },
+   {
+    "quarter": "2025Q2",
+    "period_start": "2025-04-01",
+    "period_end": "2025-06-30",
+    "submitted_at": "2025-07-17",
+    "dir": "docs/PRJ-0108/2025Q2"
+   }
+  ]
+ },
+ {
+  "code": "PRJ-0109",
+  "name": "Community Nutrition Project 09",
+  "sector": "Renewable Energy",
+  "program": "Development Grants 2024\u201326",
+  "total_budget": 115000.0,
+  "start_date": "2024-08-16",
+  "end_date": "2026-12-28",
+  "budget_lines": {
+   "Personnel": 53600.0,
+   "Equipment": 4800.0,
+   "Travel": 3300.0,
+   "Supplies": 10200.0,
+   "Consultants": 1900.0,
+   "Training": 5700.0,
+   "Construction": 33700.0,
+   "Admin": 1800.0
+  },
+  "submissions": [
+   {
+    "quarter": "2025Q1",
+    "period_start": "2025-01-01",
+    "period_end": "2025-03-31",
+    "submitted_at": "2025-04-09",
+    "dir": "docs/PRJ-0109/2025Q1"
+   },
+   {
+    "quarter": "2025Q2",
+    "period_start": "2025-04-01",
+    "period_end": "2025-06-30",
+    "submitted_at": "2025-07-18",
+    "dir": "docs/PRJ-0109/2025Q2"
+   }
+  ]
+ },
+ {
+  "code": "PRJ-0110",
+  "name": "Community Skills Training Project 10",
+  "sector": "Renewable Energy",
+  "program": "Development Grants 2024\u201326",
+  "total_budget": 139000.0,
+  "start_date": "2024-09-24",
+  "end_date": "2026-12-28",
+  "budget_lines": {
+   "Personnel": 58000.0,
+   "Equipment": 9300.0,
+   "Travel": 9900.0,
+   "Supplies": 5300.0,
+   "Consultants": 11600.0,
+   "Training": 2200.0,
+   "Construction": 40600.0,
+   "Admin": 1800.0
+  },
+  "submissions": [
+   {
+    "quarter": "2025Q1",
+    "period_start": "2025-01-01",
+    "period_end": "2025-03-31",
+    "submitted_at": "2025-04-20",
+    "dir": "docs/PRJ-0110/2025Q1"
+   },
+   {
+    "quarter": "2025Q2",
+    "period_start": "2025-04-01",
+    "period_end": "2025-06-30",
+    "submitted_at": "2025-07-13",
+    "dir": "docs/PRJ-0110/2025Q2"
+   }
+  ]
+ },
+ {
+  "code": "PRJ-0111",
+  "name": "Rural Health Outreach Project 11",
+  "sector": "Disaster Resilience",
+  "program": "Development Grants 2024\u201326",
+  "total_budget": 230000.0,
+  "start_date": "2024-09-11",
+  "end_date": "2026-06-28",
+  "budget_lines": {
+   "Personnel": 137000.0,
+   "Equipment": 2400.0,
+   "Travel": 9300.0,
+   "Supplies": 10600.0,
+   "Consultants": 44700.0,
+   "Training": 2400.0,
+   "Construction": 20700.0,
+   "Admin": 2400.0
+  },
+  "submissions": [
+   {
+    "quarter": "2025Q1",
+    "period_start": "2025-01-01",
+    "period_end": "2025-03-31",
+    "submitted_at": "2025-04-21",
+    "dir": "docs/PRJ-0111/2025Q1"
+   },
+   {
+    "quarter": "2025Q2",
+    "period_start": "2025-04-01",
+    "period_end": "2025-06-30",
+    "submitted_at": "2025-07-21",
+    "dir": "docs/PRJ-0111/2025Q2"
+   }
+  ]
+ },
+ {
+  "code": "PRJ-0112",
+  "name": "Regional Solar Grid Project 12",
+  "sector": "Digital Inclusion",
+  "program": "Development Grants 2024\u201326",
+  "total_budget": 162000.0,
+  "start_date": "2024-09-09",
+  "end_date": "2026-06-28",
+  "budget_lines": {
+   "Personnel": 39700.0,
+   "Equipment": 23300.0,
+   "Travel": 4700.0,
+   "Supplies": 5700.0,
+   "Consultants": 10500.0,
+   "Training": 8400.0,
+   "Construction": 67700.0,
+   "Admin": 2200.0
+  },
+  "submissions": [
+   {
+    "quarter": "2025Q1",
+    "period_start": "2025-01-01",
+    "period_end": "2025-03-31",
+    "submitted_at": "2025-04-09",
+    "dir": "docs/PRJ-0112/2025Q1"
+   },
+   {
+    "quarter": "2025Q2",
+    "period_start": "2025-04-01",
+    "period_end": "2025-06-30",
+    "submitted_at": "2025-07-23",
+    "dir": "docs/PRJ-0112/2025Q2"
+   }
+  ]
+ },
+ {
+  "code": "PRJ-0113",
+  "name": "Highland Sanitation Project 13",
+  "sector": "Water & Sanitation",
+  "program": "Development Grants 2024\u201326",
+  "total_budget": 222000.0,
+  "start_date": "2024-10-02",
+  "end_date": "2026-12-28",
+  "budget_lines": {
+   "Personnel": 50800.0,
+   "Equipment": 41400.0,
+   "Travel": 4000.0,
+   "Supplies": 9100.0,
+   "Consultants": 15300.0,
+   "Training": 4000.0,
+   "Construction": 94600.0,
+   "Admin": 2500.0
+  },
+  "submissions": [
+   {
+    "quarter": "2025Q1",
+    "period_start": "2025-01-01",
+    "period_end": "2025-03-31",
+    "submitted_at": "2025-04-12",
+    "dir": "docs/PRJ-0113/2025Q1"
+   },
+   {
+    "quarter": "2025Q2",
+    "period_start": "2025-04-01",
+    "period_end": "2025-06-30",
+    "submitted_at": "2025-07-21",
+    "dir": "docs/PRJ-0113/2025Q2"
+   }
+  ]
+ },
+ {
+  "code": "PRJ-0114",
+  "name": "Integrated Road Rehabilitation Project 14",
+  "sector": "Public Health",
+  "program": "Development Grants 2024\u201326",
+  "total_budget": 133000.0,
+  "start_date": "2024-10-25",
+  "end_date": "2026-06-28",
+  "budget_lines": {
+   "Personnel": 56800.0,
+   "Equipment": 11300.0,
+   "Travel": 2900.0,
+   "Supplies": 17400.0,
+   "Consultants": 5000.0,
+   "Training": 3100.0,
+   "Construction": 30400.0,
+   "Admin": 6200.0
+  },
+  "submissions": [
+   {
+    "quarter": "2025Q1",
+    "period_start": "2025-01-01",
+    "period_end": "2025-03-31",
+    "submitted_at": "2025-04-11",
+    "dir": "docs/PRJ-0114/2025Q1"
+   },
+   {
+    "quarter": "2025Q2",
+    "period_start": "2025-04-01",
+    "period_end": "2025-06-30",
+    "submitted_at": "2025-07-16",
+    "dir": "docs/PRJ-0114/2025Q2"
+   }
+  ]
+ },
+ {
+  "code": "PRJ-0115",
+  "name": "Urban Health Outreach Project 15",
+  "sector": "Water & Sanitation",
+  "program": "Development Grants 2024\u201326",
+  "total_budget": 270000.0,
+  "start_date": "2024-10-04",
+  "end_date": "2026-06-28",
+  "budget_lines": {
+   "Personnel": 75000.0,
+   "Equipment": 33000.0,
+   "Travel": 3000.0,
+   "Supplies": 20500.0,
+   "Consultants": 10900.0,
+   "Training": 3000.0,
+   "Construction": 122000.0,
+   "Admin": 3000.0
+  },
+  "submissions": [
+   {
+    "quarter": "2025Q1",
+    "period_start": "2025-01-01",
+    "period_end": "2025-03-31",
+    "submitted_at": "2025-04-21",
+    "dir": "docs/PRJ-0115/2025Q1"
+   },
+   {
+    "quarter": "2025Q2",
+    "period_start": "2025-04-01",
+    "period_end": "2025-06-30",
+    "submitted_at": "2025-07-24",
+    "dir": "docs/PRJ-0115/2025Q2"
+   }
+  ]
+ },
+ {
+  "code": "PRJ-0116",
+  "name": "Coastal Skills Training Project 16",
+  "sector": "Disaster Resilience",
+  "program": "Development Grants 2024\u201326",
+  "total_budget": 115000.0,
+  "start_date": "2024-08-11",
+  "end_date": "2026-06-28",
+  "budget_lines": {
+   "Personnel": 47300.0,
+   "Equipment": 20400.0,
+   "Travel": 2100.0,
+   "Supplies": 1800.0,
+   "Consultants": 17500.0,
+   "Training": 3300.0,
+   "Construction": 19700.0,
+   "Admin": 3100.0
+  },
+  "submissions": [
+   {
+    "quarter": "2025Q1",
+    "period_start": "2025-01-01",
+    "period_end": "2025-03-31",
+    "submitted_at": "2025-04-09",
+    "dir": "docs/PRJ-0116/2025Q1"
+   },
+   {
+    "quarter": "2025Q2",
+    "period_start": "2025-04-01",
+    "period_end": "2025-06-30",
+    "submitted_at": "2025-07-20",
+    "dir": "docs/PRJ-0116/2025Q2"
+   }
+  ]
+ },
+ {
+  "code": "PRJ-0117",
+  "name": "Sustainable Flood Resilience Project 17",
+  "sector": "Public Health",
+  "program": "Development Grants 2024\u201326",
+  "total_budget": 209000.0,
+  "start_date": "2024-09-13",
+  "end_date": "2026-09-28",
+  "budget_lines": {
+   "Personnel": 72200.0,
+   "Equipment": 24400.0,
+   "Travel": 2800.0,
+   "Supplies": 6700.0,
+   "Consultants": 17700.0,
+   "Training": 3200.0,
+   "Construction": 80000.0,
+   "Admin": 2200.0
+  },
+  "submissions": [
+   {
+    "quarter": "2025Q1",
+    "period_start": "2025-01-01",
+    "period_end": "2025-03-31",
+    "submitted_at": "2025-04-25",
+    "dir": "docs/PRJ-0117/2025Q1"
+   },
+   {
+    "quarter": "2025Q2",
+    "period_start": "2025-04-01",
+    "period_end": "2025-06-30",
+    "submitted_at": "2025-07-11",
+    "dir": "docs/PRJ-0117/2025Q2"
+   }
+  ]
+ },
+ {
+  "code": "PRJ-0118",
+  "name": "Highland Road Rehabilitation Project 18",
+  "sector": "Digital Inclusion",
+  "program": "Development Grants 2024\u201326",
+  "total_budget": 186000.0,
+  "start_date": "2024-07-02",
+  "end_date": "2026-09-28",
+  "budget_lines": {
+   "Personnel": 21600.0,
+   "Equipment": 2300.0,
+   "Travel": 2800.0,
+   "Supplies": 3100.0,
+   "Consultants": 35400.0,
+   "Training": 2000.0,
+   "Construction": 116600.0,
+   "Admin": 2000.0
+  },
+  "submissions": [
+   {
+    "quarter": "2025Q1",
+    "period_start": "2025-01-01",
+    "period_end": "2025-03-31",
+    "submitted_at": "2025-04-12",
+    "dir": "docs/PRJ-0118/2025Q1"
+   },
+   {
+    "quarter": "2025Q2",
+    "period_start": "2025-04-01",
+    "period_end": "2025-06-30",
+    "submitted_at": "2025-07-12",
+    "dir": "docs/PRJ-0118/2025Q2"
+   }
+  ]
+ },
+ {
+  "code": "PRJ-0119",
+  "name": "Urban Flood Resilience Project 19",
+  "sector": "Education",
+  "program": "Development Grants 2024\u201326",
+  "total_budget": 139000.0,
+  "start_date": "2024-09-27",
+  "end_date": "2026-12-28",
+  "budget_lines": {
+   "Personnel": 53300.0,
+   "Equipment": 34400.0,
+   "Travel": 5500.0,
+   "Supplies": 1600.0,
+   "Consultants": 19000.0,
+   "Training": 5800.0,
+   "Construction": 17500.0,
+   "Admin": 2200.0
+  },
+  "submissions": [
+   {
+    "quarter": "2025Q1",
+    "period_start": "2025-01-01",
+    "period_end": "2025-03-31",
+    "submitted_at": "2025-04-21",
+    "dir": "docs/PRJ-0119/2025Q1"
+   },
+   {
+    "quarter": "2025Q2",
+    "period_start": "2025-04-01",
+    "period_end": "2025-06-30",
+    "submitted_at": "2025-07-20",
+    "dir": "docs/PRJ-0119/2025Q2"
+   }
+  ]
+ },
+ {
+  "code": "PRJ-0120",
+  "name": "Sustainable Road Rehabilitation Project 20",
+  "sector": "Digital Inclusion",
+  "program": "Development Grants 2024\u201326",
+  "total_budget": 175000.0,
+  "start_date": "2024-09-13",
+  "end_date": "2026-09-28",
+  "budget_lines": {
+   "Personnel": 65100.0,
+   "Equipment": 41300.0,
+   "Travel": 2000.0,
+   "Supplies": 5000.0,
+   "Consultants": 4400.0,
+   "Training": 7900.0,
+   "Construction": 47200.0,
+   "Admin": 2000.0
+  },
+  "submissions": [
+   {
+    "quarter": "2025Q1",
+    "period_start": "2025-01-01",
+    "period_end": "2025-03-31",
+    "submitted_at": "2025-04-07",
+    "dir": "docs/PRJ-0120/2025Q1"
+   },
+   {
+    "quarter": "2025Q2",
+    "period_start": "2025-04-01",
+    "period_end": "2025-06-30",
+    "submitted_at": "2025-07-13",
+    "dir": "docs/PRJ-0120/2025Q2"
+   }
+  ]
+ },
+ {
+  "code": "PRJ-0121",
+  "name": "Highland Skills Training Project 21",
+  "sector": "Education",
+  "program": "Development Grants 2024\u201326",
+  "total_budget": 238000.0,
+  "start_date": "2024-10-05",
+  "end_date": "2026-06-28",
+  "budget_lines": {
+   "Personnel": 53400.0,
+   "Equipment": 5200.0,
+   "Travel": 2600.0,
+   "Supplies": 12400.0,
+   "Consultants": 11900.0,
+   "Training": 2600.0,
+   "Construction": 124600.0,
+   "Admin": 24900.0
+  },
+  "submissions": [
+   {
+    "quarter": "2025Q1",
+    "period_start": "2025-01-01",
+    "period_end": "2025-03-31",
+    "submitted_at": "2025-04-06",
+    "dir": "docs/PRJ-0121/2025Q1"
+   },
+   {
+    "quarter": "2025Q2",
+    "period_start": "2025-04-01",
+    "period_end": "2025-06-30",
+    "submitted_at": "2025-07-22",
+    "dir": "docs/PRJ-0121/2025Q2"
+   }
+  ]
+ },
+ {
+  "code": "PRJ-0122",
+  "name": "Community Sanitation Project 22",
+  "sector": "Agriculture",
+  "program": "Development Grants 2024\u201326",
+  "total_budget": 147000.0,
+  "start_date": "2024-07-03",
+  "end_date": "2026-09-28",
+  "budget_lines": {
+   "Personnel": 22200.0,
+   "Equipment": 10100.0,
+   "Travel": 1800.0,
+   "Supplies": 6300.0,
+   "Consultants": 4800.0,
+   "Training": 2200.0,
+   "Construction": 98100.0,
+   "Admin": 1800.0
+  },
+  "submissions": [
+   {
+    "quarter": "2025Q1",
+    "period_start": "2025-01-01",
+    "period_end": "2025-03-31",
+    "submitted_at": "2025-04-06",
+    "dir": "docs/PRJ-0122/2025Q1"
+   },
+   {
+    "quarter": "2025Q2",
+    "period_start": "2025-04-01",
+    "period_end": "2025-06-30",
+    "submitted_at": "2025-07-10",
+    "dir": "docs/PRJ-0122/2025Q2"
+   }
+  ]
+ },
+ {
+  "code": "PRJ-0123",
+  "name": "Coastal Nutrition Project 23",
+  "sector": "Agriculture",
+  "program": "Development Grants 2024\u201326",
+  "total_budget": 120000.0,
+  "start_date": "2024-10-03",
+  "end_date": "2026-12-28",
+  "budget_lines": {
+   "Personnel": 55800.0,
+   "Equipment": 21800.0,
+   "Travel": 2900.0,
+   "Supplies": 3700.0,
+   "Consultants": 7900.0,
+   "Training": 3300.0,
+   "Construction": 22500.0,
+   "Admin": 1700.0
+  },
+  "submissions": [
+   {
+    "quarter": "2025Q1",
+    "period_start": "2025-01-01",
+    "period_end": "2025-03-31",
+    "submitted_at": "2025-04-12",
+    "dir": "docs/PRJ-0123/2025Q1"
+   },
+   {
+    "quarter": "2025Q2",
+    "period_start": "2025-04-01",
+    "period_end": "2025-06-30",
+    "submitted_at": "2025-07-17",
+    "dir": "docs/PRJ-0123/2025Q2"
+   }
+  ]
+ },
+ {
+  "code": "PRJ-0124",
+  "name": "Coastal Nutrition Project 24",
+  "sector": "Disaster Resilience",
+  "program": "Development Grants 2024\u201326",
+  "total_budget": 1068000.0,
+  "start_date": "2024-09-20",
+  "end_date": "2026-06-28",
+  "budget_lines": {
+   "Personnel": 17900.0,
+   "Equipment": 48400.0,
+   "Travel": 11000.0,
+   "Supplies": 830800.0,
+   "Consultants": 11000.0,
+   "Training": 11000.0,
+   "Construction": 126800.0,
+   "Admin": 11000.0
+  },
+  "submissions": [
+   {
+    "quarter": "2025Q1",
+    "period_start": "2025-01-01",
+    "period_end": "2025-03-31",
+    "submitted_at": "2025-04-18",
+    "dir": "docs/PRJ-0124/2025Q1"
+   },
+   {
+    "quarter": "2025Q2",
+    "period_start": "2025-04-01",
+    "period_end": "2025-06-30",
+    "submitted_at": "2025-07-20",
+    "dir": "docs/PRJ-0124/2025Q2"
+   }
+  ]
+ },
+ {
+  "code": "PRJ-0125",
+  "name": "Urban Water Access Project 25",
+  "sector": "Rural Infrastructure",
+  "program": "Development Grants 2024\u201326",
+  "total_budget": 131000.0,
+  "start_date": "2024-10-17",
+  "end_date": "2026-06-28",
+  "budget_lines": {
+   "Personnel": 39000.0,
+   "Equipment": 26900.0,
+   "Travel": 10800.0,
+   "Supplies": 1800.0,
+   "Consultants": 33600.0,
+   "Training": 2700.0,
+   "Construction": 14300.0,
+   "Admin": 1800.0
+  },
+  "submissions": [
+   {
+    "quarter": "2025Q1",
+    "period_start": "2025-01-01",
+    "period_end": "2025-03-31",
+    "submitted_at": "2025-04-08",
+    "dir": "docs/PRJ-0125/2025Q1"
+   },
+   {
+    "quarter": "2025Q2",
+    "period_start": "2025-04-01",
+    "period_end": "2025-06-30",
+    "submitted_at": "2025-07-16",
+    "dir": "docs/PRJ-0125/2025Q2"
+   }
+  ]
+ },
+ {
+  "code": "PRJ-0126",
+  "name": "Integrated Nutrition Project 26",
+  "sector": "Public Health",
+  "program": "Development Grants 2024\u201326",
+  "total_budget": 71000.0,
+  "start_date": "2024-08-17",
+  "end_date": "2026-12-28",
+  "budget_lines": {
+   "Personnel": 42000.0,
+   "Equipment": 1100.0,
+   "Travel": 12500.0,
+   "Supplies": 4800.0,
+   "Consultants": 5600.0,
+   "Training": 1100.0,
+   "Construction": 1100.0,
+   "Admin": 2800.0
+  },
+  "submissions": [
+   {
+    "quarter": "2025Q1",
+    "period_start": "2025-01-01",
+    "period_end": "2025-03-31",
+    "submitted_at": "2025-04-14",
+    "dir": "docs/PRJ-0126/2025Q1"
+   },
+   {
+    "quarter": "2025Q2",
+    "period_start": "2025-04-01",
+    "period_end": "2025-06-30",
+    "submitted_at": "2025-09-09",
+    "dir": "docs/PRJ-0126/2025Q2"
+   }
+  ]
+ },
+ {
+  "code": "PRJ-0127",
+  "name": "Urban Sanitation Project 27",
+  "sector": "Disaster Resilience",
+  "program": "Development Grants 2024\u201326",
+  "total_budget": 196000.0,
+  "start_date": "2024-09-03",
+  "end_date": "2026-12-28",
+  "budget_lines": {
+   "Personnel": 104700.0,
+   "Equipment": 33800.0,
+   "Travel": 7600.0,
+   "Supplies": 4100.0,
+   "Consultants": 12500.0,
+   "Training": 2500.0,
+   "Construction": 28000.0,
+   "Admin": 2500.0
+  },
+  "submissions": [
+   {
+    "quarter": "2025Q1",
+    "period_start": "2025-01-01",
+    "period_end": "2025-03-31",
+    "submitted_at": "2025-04-15",
+    "dir": "docs/PRJ-0127/2025Q1"
+   },
+   {
+    "quarter": "2025Q2",
+    "period_start": "2025-04-01",
+    "period_end": "2025-06-30",
+    "submitted_at": "2025-07-13",
+    "dir": "docs/PRJ-0127/2025Q2"
+   }
+  ]
+ },
+ {
+  "code": "PRJ-0128",
+  "name": "Integrated Nutrition Project 28",
+  "sector": "Disaster Resilience",
+  "program": "Development Grants 2024\u201326",
+  "total_budget": 279000.0,
+  "start_date": "2024-09-13",
+  "end_date": "2026-09-28",
+  "budget_lines": {
+   "Personnel": 51400.0,
+   "Equipment": 13400.0,
+   "Travel": 3600.0,
+   "Supplies": 4500.0,
+   "Consultants": 158000.0,
+   "Training": 5900.0,
+   "Construction": 39200.0,
+   "Admin": 2800.0
+  },
+  "submissions": [
+   {
+    "quarter": "2025Q1",
+    "period_start": "2025-01-01",
+    "period_end": "2025-03-31",
+    "submitted_at": "2025-04-24",
+    "dir": "docs/PRJ-0128/2025Q1"
+   },
+   {
+    "quarter": "2025Q2",
+    "period_start": "2025-04-01",
+    "period_end": "2025-06-30",
+    "submitted_at": "2025-07-16",
+    "dir": "docs/PRJ-0128/2025Q2"
+   }
+  ]
+ },
+ {
+  "code": "PRJ-0129",
+  "name": "Integrated Literacy Project 29",
+  "sector": "Disaster Resilience",
+  "program": "Development Grants 2024\u201326",
+  "total_budget": 145000.0,
+  "start_date": "2024-08-15",
+  "end_date": "2026-12-28",
+  "budget_lines": {
+   "Personnel": 37600.0,
+   "Equipment": 2100.0,
+   "Travel": 2300.0,
+   "Supplies": 2100.0,
+   "Consultants": 19000.0,
+   "Training": 10600.0,
+   "Construction": 68400.0,
+   "Admin": 2500.0
+  },
+  "submissions": [
+   {
+    "quarter": "2025Q1",
+    "period_start": "2025-01-01",
+    "period_end": "2025-03-31",
+    "submitted_at": "2025-04-25",
+    "dir": "docs/PRJ-0129/2025Q1"
+   },
+   {
+    "quarter": "2025Q2",
+    "period_start": "2025-04-01",
+    "period_end": "2025-06-30",
+    "submitted_at": "2025-07-05",
+    "dir": "docs/PRJ-0129/2025Q2"
+   }
+  ]
+ },
+ {
+  "code": "PRJ-0130",
+  "name": "Community Health Outreach Project 30",
+  "sector": "Disaster Resilience",
+  "program": "Development Grants 2024\u201326",
+  "total_budget": 123000.0,
+  "start_date": "2024-09-08",
+  "end_date": "2026-09-28",
+  "budget_lines": {
+   "Personnel": 31700.0,
+   "Equipment": 34500.0,
+   "Travel": 8600.0,
+   "Supplies": 23400.0,
+   "Consultants": 20000.0,
+   "Training": 1700.0,
+   "Construction": 1700.0,
+   "Admin": 1700.0
+  },
+  "submissions": [
+   {
+    "quarter": "2025Q1",
+    "period_start": "2025-01-01",
+    "period_end": "2025-03-31",
+    "submitted_at": "2025-04-20",
+    "dir": "docs/PRJ-0130/2025Q1"
+   },
+   {
+    "quarter": "2025Q2",
+    "period_start": "2025-04-01",
+    "period_end": "2025-06-30",
+    "submitted_at": "2025-07-09",
+    "dir": "docs/PRJ-0130/2025Q2"
+   }
+  ]
+ },
+ {
+  "code": "PRJ-0131",
+  "name": "Urban Road Rehabilitation Project 31",
+  "sector": "Public Health",
+  "program": "Development Grants 2024\u201326",
+  "total_budget": 189000.0,
+  "start_date": "2024-10-19",
+  "end_date": "2026-09-28",
+  "budget_lines": {
+   "Personnel": 65300.0,
+   "Equipment": 2500.0,
+   "Travel": 2500.0,
+   "Supplies": 2500.0,
+   "Consultants": 2500.0,
+   "Training": 23100.0,
+   "Construction": 88000.0,
+   "Admin": 2500.0
+  },
+  "submissions": [
+   {
+    "quarter": "2025Q1",
+    "period_start": "2025-01-01",
+    "period_end": "2025-03-31",
+    "submitted_at": "2025-04-17",
+    "dir": "docs/PRJ-0131/2025Q1"
+   },
+   {
+    "quarter": "2025Q2",
+    "period_start": "2025-04-01",
+    "period_end": "2025-06-30",
+    "submitted_at": "2025-07-19",
+    "dir": "docs/PRJ-0131/2025Q2"
+   }
+  ]
+ },
+ {
+  "code": "PRJ-0132",
+  "name": "Integrated Skills Training Project 32",
+  "sector": "Rural Infrastructure",
+  "program": "Development Grants 2024\u201326",
+  "total_budget": 189000.0,
+  "start_date": "2024-10-10",
+  "end_date": "2026-06-28",
+  "budget_lines": {
+   "Personnel": 29300.0,
+   "Equipment": 15000.0,
+   "Travel": 2100.0,
+   "Supplies": 4900.0,
+   "Consultants": 37600.0,
+   "Training": 4600.0,
+   "Construction": 91600.0,
+   "Admin": 3900.0
+  },
+  "submissions": [
+   {
+    "quarter": "2025Q1",
+    "period_start": "2025-01-01",
+    "period_end": "2025-03-31",
+    "submitted_at": "2025-04-22",
+    "dir": "docs/PRJ-0132/2025Q1"
+   },
+   {
+    "quarter": "2025Q2",
+    "period_start": "2025-04-01",
+    "period_end": "2025-06-30",
+    "submitted_at": "2025-07-05",
+    "dir": "docs/PRJ-0132/2025Q2"
+   }
+  ]
+ },
+ {
+  "code": "PRJ-0133",
+  "name": "Regional Literacy Project 33",
+  "sector": "Digital Inclusion",
+  "program": "Development Grants 2024\u201326",
+  "total_budget": 223000.0,
+  "start_date": "2024-09-04",
+  "end_date": "2026-09-28",
+  "budget_lines": {
+   "Personnel": 65400.0,
+   "Equipment": 38400.0,
+   "Travel": 2400.0,
+   "Supplies": 9200.0,
+   "Consultants": 13300.0,
+   "Training": 2600.0,
+   "Construction": 87500.0,
+   "Admin": 4500.0
+  },
+  "submissions": [
+   {
+    "quarter": "2025Q1",
+    "period_start": "2025-01-01",
+    "period_end": "2025-03-31",
+    "submitted_at": "2025-04-12",
+    "dir": "docs/PRJ-0133/2025Q1"
+   },
+   {
+    "quarter": "2025Q2",
+    "period_start": "2025-04-01",
+    "period_end": "2025-06-30",
+    "submitted_at": "2025-07-20",
+    "dir": "docs/PRJ-0133/2025Q2"
+   }
+  ]
+ },
+ {
+  "code": "PRJ-0134",
+  "name": "Community Irrigation Project 34",
+  "sector": "Disaster Resilience",
+  "program": "Development Grants 2024\u201326",
+  "total_budget": 122000.0,
+  "start_date": "2024-07-04",
+  "end_date": "2026-12-28",
+  "budget_lines": {
+   "Personnel": 45800.0,
+   "Equipment": 2600.0,
+   "Travel": 12400.0,
+   "Supplies": 5000.0,
+   "Consultants": 43700.0,
+   "Training": 1700.0,
+   "Construction": 7300.0,
+   "Admin": 3000.0
+  },
+  "submissions": [
+   {
+    "quarter": "2025Q1",
+    "period_start": "2025-01-01",
+    "period_end": "2025-03-31",
+    "submitted_at": "2025-04-21",
+    "dir": "docs/PRJ-0134/2025Q1"
+   },
+   {
+    "quarter": "2025Q2",
+    "period_start": "2025-04-01",
+    "period_end": "2025-06-30",
+    "submitted_at": "2025-07-13",
+    "dir": "docs/PRJ-0134/2025Q2"
+   }
+  ]
+ },
+ {
+  "code": "PRJ-0135",
+  "name": "Community Nutrition Project 35",
+  "sector": "Education",
+  "program": "Development Grants 2024\u201326",
+  "total_budget": 162000.0,
+  "start_date": "2024-10-21",
+  "end_date": "2026-06-28",
+  "budget_lines": {
+   "Personnel": 44500.0,
+   "Equipment": 54400.0,
+   "Travel": 2800.0,
+   "Supplies": 7100.0,
+   "Consultants": 33300.0,
+   "Training": 2200.0,
+   "Construction": 15400.0,
+   "Admin": 2200.0
+  },
+  "submissions": [
+   {
+    "quarter": "2025Q1",
+    "period_start": "2025-01-01",
+    "period_end": "2025-03-31",
+    "submitted_at": "2025-04-12",
+    "dir": "docs/PRJ-0135/2025Q1"
+   },
+   {
+    "quarter": "2025Q2",
+    "period_start": "2025-04-01",
+    "period_end": "2025-06-30",
+    "submitted_at": "2025-07-16",
+    "dir": "docs/PRJ-0135/2025Q2"
+   }
+  ]
+ },
+ {
+  "code": "PRJ-0136",
+  "name": "Coastal Road Rehabilitation Project 36",
+  "sector": "Digital Inclusion",
+  "program": "Development Grants 2024\u201326",
+  "total_budget": 182000.0,
+  "start_date": "2024-07-28",
+  "end_date": "2026-09-28",
+  "budget_lines": {
+   "Personnel": 43300.0,
+   "Equipment": 24500.0,
+   "Travel": 2200.0,
+   "Supplies": 2100.0,
+   "Consultants": 26700.0,
+   "Training": 2000.0,
+   "Construction": 75700.0,
+   "Admin": 5700.0
+  },
+  "submissions": [
+   {
+    "quarter": "2025Q1",
+    "period_start": "2025-01-01",
+    "period_end": "2025-03-31",
+    "submitted_at": "2025-04-13",
+    "dir": "docs/PRJ-0136/2025Q1"
+   },
+   {
+    "quarter": "2025Q2",
+    "period_start": "2025-04-01",
+    "period_end": "2025-06-30",
+    "submitted_at": "2025-07-16",
+    "dir": "docs/PRJ-0136/2025Q2"
+   }
+  ]
+ },
+ {
+  "code": "PRJ-0137",
+  "name": "Urban Water Access Project 37",
+  "sector": "Renewable Energy",
+  "program": "Development Grants 2024\u201326",
+  "total_budget": 144000.0,
+  "start_date": "2024-09-12",
+  "end_date": "2026-06-28",
+  "budget_lines": {
+   "Personnel": 92400.0,
+   "Equipment": 5500.0,
+   "Travel": 1700.0,
+   "Supplies": 10300.0,
+   "Consultants": 17600.0,
+   "Training": 8900.0,
+   "Construction": 5400.0,
+   "Admin": 1700.0
+  },
+  "submissions": [
+   {
+    "quarter": "2025Q1",
+    "period_start": "2025-01-01",
+    "period_end": "2025-03-31",
+    "submitted_at": "2025-04-18",
+    "dir": "docs/PRJ-0137/2025Q1"
+   },
+   {
+    "quarter": "2025Q2",
+    "period_start": "2025-04-01",
+    "period_end": "2025-06-30",
+    "submitted_at": "2025-07-16",
+    "dir": "docs/PRJ-0137/2025Q2"
+   }
+  ]
+ },
+ {
+  "code": "PRJ-0138",
+  "name": "Highland Flood Resilience Project 38",
+  "sector": "Agriculture",
+  "program": "Development Grants 2024\u201326",
+  "total_budget": 179000.0,
+  "start_date": "2024-10-26",
+  "end_date": "2026-09-28",
+  "budget_lines": {
+   "Personnel": 83000.0,
+   "Equipment": 62400.0,
+   "Travel": 5800.0,
+   "Supplies": 5000.0,
+   "Consultants": 7800.0,
+   "Training": 5200.0,
+   "Construction": 7500.0,
+   "Admin": 1900.0
+  },
+  "submissions": [
+   {
+    "quarter": "2025Q1",
+    "period_start": "2025-01-01",
+    "period_end": "2025-03-31",
+    "submitted_at": "2025-04-18",
+    "dir": "docs/PRJ-0138/2025Q1"
+   },
+   {
+    "quarter": "2025Q2",
+    "period_start": "2025-04-01",
+    "period_end": "2025-06-30",
+    "submitted_at": "2025-07-08",
+    "dir": "docs/PRJ-0138/2025Q2"
+   }
+  ]
+ },
+ {
+  "code": "PRJ-0139",
+  "name": "Community Health Outreach Project 39",
+  "sector": "Agriculture",
+  "program": "Development Grants 2024\u201326",
+  "total_budget": 158000.0,
+  "start_date": "2024-08-21",
+  "end_date": "2026-06-28",
+  "budget_lines": {
+   "Personnel": 61900.0,
+   "Equipment": 45100.0,
+   "Travel": 4900.0,
+   "Supplies": 3100.0,
+   "Consultants": 1900.0,
+   "Training": 8500.0,
+   "Construction": 30900.0,
+   "Admin": 1900.0
+  },
+  "submissions": [
+   {
+    "quarter": "2025Q1",
+    "period_start": "2025-01-01",
+    "period_end": "2025-03-31",
+    "submitted_at": "2025-04-25",
+    "dir": "docs/PRJ-0139/2025Q1"
+   },
+   {
+    "quarter": "2025Q2",
+    "period_start": "2025-04-01",
+    "period_end": "2025-06-30",
+    "submitted_at": "2025-07-17",
+    "dir": "docs/PRJ-0139/2025Q2"
+   }
+  ]
+ },
+ {
+  "code": "PRJ-0140",
+  "name": "Rural Flood Resilience Project 40",
+  "sector": "Renewable Energy",
+  "program": "Development Grants 2024\u201326",
+  "total_budget": 112000.0,
+  "start_date": "2024-08-26",
+  "end_date": "2026-12-28",
+  "budget_lines": {
+   "Personnel": 37300.0,
+   "Equipment": 12400.0,
+   "Travel": 2500.0,
+   "Supplies": 4800.0,
+   "Consultants": 9100.0,
+   "Training": 4300.0,
+   "Construction": 40000.0,
+   "Admin": 1400.0
+  },
+  "submissions": [
+   {
+    "quarter": "2025Q1",
+    "period_start": "2025-01-01",
+    "period_end": "2025-03-31",
+    "submitted_at": "2025-04-20",
+    "dir": "docs/PRJ-0140/2025Q1"
+   },
+   {
+    "quarter": "2025Q2",
+    "period_start": "2025-04-01",
+    "period_end": "2025-06-30",
+    "submitted_at": "2025-07-18",
+    "dir": "docs/PRJ-0140/2025Q2"
+   }
+  ]
+ },
+ {
+  "code": "PRJ-0141",
+  "name": "Urban Skills Training Project 41",
+  "sector": "Disaster Resilience",
+  "program": "Development Grants 2024\u201326",
+  "total_budget": 196000.0,
+  "start_date": "2024-07-28",
+  "end_date": "2026-09-28",
+  "budget_lines": {
+   "Personnel": 70400.0,
+   "Equipment": 17300.0,
+   "Travel": 7600.0,
+   "Supplies": 6500.0,
+   "Consultants": 2100.0,
+   "Training": 5500.0,
+   "Construction": 84800.0,
+   "Admin": 2100.0
+  },
+  "submissions": [
+   {
+    "quarter": "2025Q1",
+    "period_start": "2025-01-01",
+    "period_end": "2025-03-31",
+    "submitted_at": "2025-04-24",
+    "dir": "docs/PRJ-0141/2025Q1"
+   },
+   {
+    "quarter": "2025Q2",
+    "period_start": "2025-04-01",
+    "period_end": "2025-06-30",
+    "submitted_at": "2025-07-11",
+    "dir": "docs/PRJ-0141/2025Q2"
+   }
+  ]
+ },
+ {
+  "code": "PRJ-0142",
+  "name": "Rural Water Access Project",
+  "sector": "Water & Sanitation",
+  "program": "Development Grants 2024\u201326",
+  "total_budget": 193000.0,
+  "start_date": "2024-07-25",
+  "end_date": "2026-12-28",
+  "budget_lines": {
+   "Personnel": 55400.0,
+   "Equipment": 61300.0,
+   "Travel": 4590.0,
+   "Supplies": 12100.0,
+   "Consultants": 28000.0,
+   "Training": 10100.0,
+   "Construction": 19800.0,
+   "Admin": 2100.0
+  },
+  "submissions": [
+   {
+    "quarter": "2025Q1",
+    "period_start": "2025-01-01",
+    "period_end": "2025-03-31",
+    "submitted_at": "2025-04-21",
+    "dir": "docs/PRJ-0142/2025Q1"
+   },
+   {
+    "quarter": "2025Q2",
+    "period_start": "2025-04-01",
+    "period_end": "2025-06-30",
+    "submitted_at": "2025-07-23",
+    "dir": "docs/PRJ-0142/2025Q2"
+   }
+  ]
+ },
+ {
+  "code": "PRJ-0143",
+  "name": "Coastal Irrigation Project 43",
+  "sector": "Education",
+  "program": "Development Grants 2024\u201326",
+  "total_budget": 186000.0,
+  "start_date": "2024-07-19",
+  "end_date": "2026-06-28",
+  "budget_lines": {
+   "Personnel": 37000.0,
+   "Equipment": 55700.0,
+   "Travel": 12900.0,
+   "Supplies": 5200.0,
+   "Consultants": 23600.0,
+   "Training": 4300.0,
+   "Construction": 44900.0,
+   "Admin": 2000.0
+  },
+  "submissions": [
+   {
+    "quarter": "2025Q1",
+    "period_start": "2025-01-01",
+    "period_end": "2025-03-31",
+    "submitted_at": "2025-04-09",
+    "dir": "docs/PRJ-0143/2025Q1"
+   },
+   {
+    "quarter": "2025Q2",
+    "period_start": "2025-04-01",
+    "period_end": "2025-06-30",
+    "submitted_at": "2025-07-11",
+    "dir": "docs/PRJ-0143/2025Q2"
+   }
+  ]
+ },
+ {
+  "code": "PRJ-0144",
+  "name": "Regional Literacy Project 44",
+  "sector": "Agriculture",
+  "program": "Development Grants 2024\u201326",
+  "total_budget": 229000.0,
+  "start_date": "2024-10-05",
+  "end_date": "2026-12-28",
+  "budget_lines": {
+   "Personnel": 118500.0,
+   "Equipment": 27000.0,
+   "Travel": 12800.0,
+   "Supplies": 7400.0,
+   "Consultants": 2400.0,
+   "Training": 3700.0,
+   "Construction": 54900.0,
+   "Admin": 2400.0
+  },
+  "submissions": [
+   {
+    "quarter": "2025Q1",
+    "period_start": "2025-01-01",
+    "period_end": "2025-03-31",
+    "submitted_at": "2025-04-10",
+    "dir": "docs/PRJ-0144/2025Q1"
+   },
+   {
+    "quarter": "2025Q2",
+    "period_start": "2025-04-01",
+    "period_end": "2025-06-30",
+    "submitted_at": "2025-07-14",
+    "dir": "docs/PRJ-0144/2025Q2"
+   }
+  ]
+ },
+ {
+  "code": "PRJ-0145",
+  "name": "Community Solar Grid Project 45",
+  "sector": "Disaster Resilience",
+  "program": "Development Grants 2024\u201326",
+  "total_budget": 133000.0,
+  "start_date": "2024-09-11",
+  "end_date": "2026-09-28",
+  "budget_lines": {
+   "Personnel": 30400.0,
+   "Equipment": 23200.0,
+   "Travel": 1080.0,
+   "Supplies": 13500.0,
+   "Consultants": 45800.0,
+   "Training": 8700.0,
+   "Construction": 8500.0,
+   "Admin": 1600.0
+  },
+  "submissions": [
+   {
+    "quarter": "2025Q1",
+    "period_start": "2025-01-01",
+    "period_end": "2025-03-31",
+    "submitted_at": "2025-04-15",
+    "dir": "docs/PRJ-0145/2025Q1"
+   },
+   {
+    "quarter": "2025Q2",
+    "period_start": "2025-04-01",
+    "period_end": "2025-06-30",
+    "submitted_at": "2025-07-07",
+    "dir": "docs/PRJ-0145/2025Q2"
+   }
+  ]
+ },
+ {
+  "code": "PRJ-0146",
+  "name": "Rural Solar Grid Project 46",
+  "sector": "Disaster Resilience",
+  "program": "Development Grants 2024\u201326",
+  "total_budget": 291000.0,
+  "start_date": "2024-09-01",
+  "end_date": "2026-12-28",
+  "budget_lines": {
+   "Personnel": 64700.0,
+   "Equipment": 22900.0,
+   "Travel": 8100.0,
+   "Supplies": 3500.0,
+   "Consultants": 37500.0,
+   "Training": 7600.0,
+   "Construction": 143600.0,
+   "Admin": 3500.0
+  },
+  "submissions": [
+   {
+    "quarter": "2025Q1",
+    "period_start": "2025-01-01",
+    "period_end": "2025-03-31",
+    "submitted_at": "2025-04-09",
+    "dir": "docs/PRJ-0146/2025Q1"
+   },
+   {
+    "quarter": "2025Q2",
+    "period_start": "2025-04-01",
+    "period_end": "2025-06-30",
+    "submitted_at": "2025-07-17",
+    "dir": "docs/PRJ-0146/2025Q2"
+   }
+  ]
+ },
+ {
+  "code": "PRJ-0147",
+  "name": "Integrated Flood Resilience Project 47",
+  "sector": "Agriculture",
+  "program": "Development Grants 2024\u201326",
+  "total_budget": 248000.0,
+  "start_date": "2024-09-11",
+  "end_date": "2026-09-28",
+  "budget_lines": {
+   "Personnel": 55700.0,
+   "Equipment": 4900.0,
+   "Travel": 2600.0,
+   "Supplies": 2600.0,
+   "Consultants": 14600.0,
+   "Training": 7700.0,
+   "Construction": 157500.0,
+   "Admin": 2600.0
+  },
+  "submissions": [
+   {
+    "quarter": "2025Q1",
+    "period_start": "2025-01-01",
+    "period_end": "2025-03-31",
+    "submitted_at": "2025-04-18",
+    "dir": "docs/PRJ-0147/2025Q1"
+   },
+   {
+    "quarter": "2025Q2",
+    "period_start": "2025-04-01",
+    "period_end": "2025-06-30",
+    "submitted_at": "2025-07-11",
+    "dir": "docs/PRJ-0147/2025Q2"
+   }
+  ]
+ },
+ {
+  "code": "PRJ-0148",
+  "name": "Highland Water Access Project 48",
+  "sector": "Digital Inclusion",
+  "program": "Development Grants 2024\u201326",
+  "total_budget": 245000.0,
+  "start_date": "2024-07-15",
+  "end_date": "2026-12-28",
+  "budget_lines": {
+   "Personnel": 60500.0,
+   "Equipment": 2700.0,
+   "Travel": 5200.0,
+   "Supplies": 2700.0,
+   "Consultants": 16800.0,
+   "Training": 2700.0,
+   "Construction": 151700.0,
+   "Admin": 2700.0
+  },
+  "submissions": [
+   {
+    "quarter": "2025Q1",
+    "period_start": "2025-01-01",
+    "period_end": "2025-03-31",
+    "submitted_at": "2025-04-18",
+    "dir": "docs/PRJ-0148/2025Q1"
+   },
+   {
+    "quarter": "2025Q2",
+    "period_start": "2025-04-01",
+    "period_end": "2025-06-30",
+    "submitted_at": "2025-07-24",
+    "dir": "docs/PRJ-0148/2025Q2"
+   }
+  ]
+ },
+ {
+  "code": "PRJ-0149",
+  "name": "Community Road Rehabilitation Project 49",
+  "sector": "Renewable Energy",
+  "program": "Development Grants 2024\u201326",
+  "total_budget": 98000.0,
+  "start_date": "2024-10-11",
+  "end_date": "2026-12-28",
+  "budget_lines": {
+   "Personnel": 20200.0,
+   "Equipment": 11400.0,
+   "Travel": 9300.0,
+   "Supplies": 9100.0,
+   "Consultants": 20900.0,
+   "Training": 3000.0,
+   "Construction": 19000.0,
+   "Admin": 5500.0
+  },
+  "submissions": [
+   {
+    "quarter": "2025Q1",
+    "period_start": "2025-01-01",
+    "period_end": "2025-03-31",
+    "submitted_at": "2025-04-09",
+    "dir": "docs/PRJ-0149/2025Q1"
+   },
+   {
+    "quarter": "2025Q2",
+    "period_start": "2025-04-01",
+    "period_end": "2025-06-30",
+    "submitted_at": "2025-07-19",
+    "dir": "docs/PRJ-0149/2025Q2"
+   }
+  ]
+ },
+ {
+  "code": "PRJ-0150",
+  "name": "Rural Solar Grid Project 50",
+  "sector": "Water & Sanitation",
+  "program": "Development Grants 2024\u201326",
+  "total_budget": 251000.0,
+  "start_date": "2024-09-24",
+  "end_date": "2026-09-28",
+  "budget_lines": {
+   "Personnel": 57400.0,
+   "Equipment": 11100.0,
+   "Travel": 4500.0,
+   "Supplies": 2500.0,
+   "Consultants": 12900.0,
+   "Training": 2500.0,
+   "Construction": 152000.0,
+   "Admin": 7800.0
+  },
+  "submissions": [
+   {
+    "quarter": "2025Q1",
+    "period_start": "2025-01-01",
+    "period_end": "2025-03-31",
+    "submitted_at": "2025-04-05",
+    "dir": "docs/PRJ-0150/2025Q1"
+   },
+   {
+    "quarter": "2025Q2",
+    "period_start": "2025-04-01",
+    "period_end": "2025-06-30",
+    "submitted_at": "2025-07-23",
+    "dir": "docs/PRJ-0150/2025Q2"
+   }
+  ]
+ }
+]

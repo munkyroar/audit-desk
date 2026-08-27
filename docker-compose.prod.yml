@@ -1,0 +1,25 @@
+# TLS overlay: nginx terminates HTTPS itself instead of relying on an
+# upstream load balancer. Use together with the base file:
+#
+#   docker compose -f docker-compose.yml -f docker-compose.prod.yml up -d --build
+#
+# Requires certificates already present on the host at the paths below before
+# nginx starts -- see DEPLOYMENT.md for how to obtain them with certbot.
+# ADMIN_DOMAIN and PORTAL_DOMAIN (from .env) must already point (DNS A/AAAA
+# records) at this host before requesting certificates.
+
+services:
+  nginx:
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      # Swap the HTTP-only template baked into the image for the TLS one,
+      # at the exact path the image's entrypoint reads from -- no rebuild.
+      - ./nginx/templates/tls.conf.template:/etc/nginx/templates/default.conf.template:ro
+      - ./certs/admin:/etc/nginx/certs/admin:ro
+      - ./certs/portal:/etc/nginx/certs/portal:ro
+      - certbot_webroot:/var/www/certbot:ro
+
+volumes:
+  certbot_webroot:

@@ -1,0 +1,155 @@
+# HTTPS variant -- nginx terminates TLS itself. Activated by
+# docker-compose.prod.yml, which mounts this directory as the templates dir
+# instead of default.conf.template, and mounts certificates into
+# /etc/nginx/certs/{admin,portal}/{fullchain,privkey}.pem (see DEPLOYMENT.md
+# for how to obtain them, e.g. certbot).
+#
+# ${ADMIN_DOMAIN} / ${PORTAL_DOMAIN} / ${BACKEND_UPSTREAM} come from the
+# container environment via the nginx image's built-in envsubst-on-templates
+# entrypoint (see docker-compose.yml / docker-compose.prod.yml).
+
+server_tokens off;
+
+gzip on;
+gzip_comp_level 5;
+gzip_min_length 512;
+gzip_types text/plain text/css application/json application/javascript
+           text/javascript application/xml text/xml image/svg+xml;
+
+limit_req_zone $binary_remote_addr zone=general_zone:10m rate=20r/s;
+limit_req_zone $binary_remote_addr zone=auth_zone:10m rate=10r/m;
+limit_conn_zone $binary_remote_addr zone=perip_zone:10m;
+
+upstream backend_upstream {
+    server ${BACKEND_UPSTREAM};
+    keepalive 32;
+}
+
+# Plain-HTTP: only here to redirect to HTTPS and serve ACME HTTP-01
+# challenges for certificate renewal. Nothing else is served over HTTP.
+server {
+    listen 80;
+    server_name ${ADMIN_DOMAIN} ${PORTAL_DOMAIN};
+
+    location /.well-known/acme-challenge/ {
+        root /var/www/certbot;
+    }
+
+    location / {
+        return 301 https://$host$request_uri;
+    }
+}
+
+server {
+    listen 443 ssl;
+    http2 on;
+    server_name ${ADMIN_DOMAIN};
+
+    ssl_certificate     /etc/nginx/certs/admin/fullchain.pem;
+    ssl_certificate_key /etc/nginx/certs/admin/privkey.pem;
+    ssl_protocols TLSv1.2 TLSv1.3;
+    ssl_ciphers HIGH:!aNULL:!MD5;
+    ssl_prefer_server_ciphers on;
+    ssl_session_cache shared:SSL:10m;
+    ssl_session_timeout 1d;
+
+    add_header Strict-Transport-Security "max-age=31536000; includeSubDomains" always;
+
+    client_max_body_size 20m;
+    limit_conn perip_zone 20;
+
+    # --- optional IP allowlist for the staff workspace ---------------------
+    # allow 203.0.113.0/24;      # your office / VPN range
+    # allow 198.51.100.10;       # a specific static IP
+    # deny  all;
+    # -------------------------------------------------------------------
+
+    location = /healthz {
+        access_log off;
+        return 200 "ok\n";
+        add_header Content-Type text/plain;
+    }
+
+    location /api/auth/login {
+        limit_req zone=auth_zone burst=5 nodelay;
+        proxy_pass http://backend_upstream;
+        include /etc/nginx/proxy_params.inc;
+    }
+
+    location /api/ {
+        limit_req zone=general_zone burst=40 nodelay;
+        proxy_pass http://backend_upstream;
+        include /etc/nginx/proxy_params.inc;
+    }
+
+    location / {
+        root /usr/share/nginx/html/admin;
+        try_files $uri $uri/ /index.html;
+        add_header X-Content-Type-Options nosniff always;
+        add_header X-Frame-Options DENY always;
+        add_header Referrer-Policy strict-origin-when-cross-origin always;
+    }
+
+    location ~* \.(?:js|css|png|jpg|jpeg|gif|svg|woff2?|ttf)$ {
+        root /usr/share/nginx/html/admin;
+        expires 7d;
+        add_header Cache-Control "public, max-age=604800, immutable";
+    }
+}
+
+server {
+    listen 443 ssl;
+    http2 on;
+    server_name ${PORTAL_DOMAIN};
+
+    ssl_certificate     /etc/nginx/certs/portal/fullchain.pem;
+    ssl_certificate_key /etc/nginx/certs/portal/privkey.pem;
+    ssl_protocols TLSv1.2 TLSv1.3;
+    ssl_ciphers HIGH:!aNULL:!MD5;
+    ssl_prefer_server_ciphers on;
+    ssl_session_cache shared:SSL:10m;
+    ssl_session_timeout 1d;
+
+    add_header Strict-Transport-Security "max-age=31536000; includeSubDomains" always;
+
+    client_max_body_size 20m;
+    limit_conn perip_zone 20;
+
+    location = /healthz {
+        access_log off;
+        return 200 "ok\n";
+        add_header Content-Type text/plain;
+    }
+
+    location /api/auth/login {
+        limit_req zone=auth_zone burst=5 nodelay;
+        proxy_pass http://backend_upstream;
+        include /etc/nginx/proxy_params.inc;
+    }
+
+    location /api/portal/public/signup {
+        limit_req zone=auth_zone burst=3 nodelay;
+        proxy_pass http://backend_upstream;
+        include /etc/nginx/proxy_params.inc;
+    }
+
+    location /api/ {
+        limit_req zone=general_zone burst=40 nodelay;
+        proxy_pass http://backend_upstream;
+        include /etc/nginx/proxy_params.inc;
+    }
+
+    location / {
+        root /usr/share/nginx/html/portal;
+        try_files $uri $uri/ /index.html;
+        add_header X-Content-Type-Options nosniff always;
+        add_header X-Frame-Options DENY always;
+        add_header Referrer-Policy strict-origin-when-cross-origin always;
+    }
+
+    location ~* \.(?:js|css|png|jpg|jpeg|gif|svg|woff2?|ttf)$ {
+        root /usr/share/nginx/html/portal;
+        expires 7d;
+        add_header Cache-Control "public, max-age=604800, immutable";
+    }
+}

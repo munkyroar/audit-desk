@@ -1,0 +1,9 @@
+# Used when backend/Dockerfile builds with context: ./backend
+.venv
+audit.db
+**/__pycache__
+**/*.pyc
+data/uploads
+data/docs
+tests/__pycache__
+.env

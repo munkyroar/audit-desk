@@ -1,0 +1,92 @@
+# Grant compliance rule catalog.
+# Each rule is configurable: toggle `enabled`, tune `params`, adjust `severity`.
+# Severities: low | medium | high
+
+defaults:
+  currency: USD
+
+rules:
+  - id: R1
+    name: Budget line overrun
+    description: Cumulative spend on a budget line exceeds the approved amount beyond tolerance.
+    severity: high
+    enabled: true
+    params: { tolerance_pct: 10 }
+
+  - id: R2
+    name: Ineligible expense category
+    description: Expense charged to a category not eligible under grant conditions.
+    severity: high
+    enabled: true
+    params:
+      eligible_categories: [Personnel, Equipment, Travel, Supplies, Consultants, Training, Construction, Admin]
+
+  - id: R3
+    name: Procurement threshold without competitive bidding
+    description: Single purchase at/above the competitive-bidding threshold with no bid reference on the invoice.
+    severity: high
+    enabled: true
+    params: { threshold: 10000 }
+
+  - id: R4
+    name: Late report submission
+    description: Utilization report submitted after the period end plus grace days.
+    severity: medium
+    enabled: true
+    params: { grace_days: 30 }
+
+  - id: R5
+    name: Expense outside project period
+    description: Expense or invoice dated before project start or after project end.
+    severity: high
+    enabled: true
+    params: {}
+
+  - id: R6
+    name: Expense outside reporting quarter
+    description: Expense dated after the reporting period it was claimed in.
+    severity: medium
+    enabled: true
+    params: {}
+
+  - id: R7
+    name: Missing supporting invoice
+    description: Reported expense above the documentation threshold with no matching invoice.
+    severity: medium
+    enabled: true
+    params: { min_amount: 1000 }
+
+  - id: R8
+    name: Invoice/report amount mismatch
+    description: Matched invoice amount differs from the reported expense amount beyond tolerance.
+    severity: medium
+    enabled: true
+    params: { tolerance_pct: 2 }
+
+  - id: R9
+    name: Duplicate invoice number
+    description: The same invoice number appears more than once within the project.
+    severity: high
+    enabled: true
+    params: {}
+
+  - id: R10
+    name: Admin/overhead cap exceeded
+    description: Admin category exceeds the allowed share of quarterly spend.
+    severity: medium
+    enabled: true
+    params: { cap_pct: 15 }
+
+  - id: R11
+    name: Invalid amount
+    description: Zero or negative expense amounts in the utilization report.
+    severity: low
+    enabled: true
+    params: {}
+
+  - id: R12
+    name: Utilization below tranche threshold
+    description: Previous tranche utilization below the minimum required before further disbursement.
+    severity: medium
+    enabled: true
+    params: { min_utilization_pct: 80 }
