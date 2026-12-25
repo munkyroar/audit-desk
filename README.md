@@ -115,7 +115,7 @@ python evaluation/evaluate.py  # precision/recall vs injected ground truth
 | Regenerate demo data | `python backend/seed.py` |
 
 ## Honest limitations
-- Single-auditor prototype: no authentication, roles, or audit-log export.
+- Prototype: role-based logins, account lockout and an append-only audit log are in place, but the log has no viewer or export yet.
 - Synthetic documents follow one invoice layout family; real-world extraction
   needs per-format templates or a layout-aware model.
 - Statistical detectors trade precision for coverage by design; they are
